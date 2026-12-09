@@ -1,0 +1,122 @@
+# Per-cycle output trace for scenario: policy_handcraft
+# Interface: m_valid/m_data[31:0]/m_tail/m_urg/m_ch + downstream m_ready;
+# H= marks a TRUE egress handshake (m_valid & m_ready at the posedge).
+# s_rdy = registered per-channel ingress ready vector [ch3..ch0],
+# s_vld = source valid vector [ch3..ch0] sampled at the negedge snapshot.
+
+ cyc mv m_ch m_urg m_tail     m_data  s_rdy  s_vld  handshake
+   1  0    0     0      0 0x00000000 0000  0000  
+   2  0    0     0      0 0x00000000 0000  0000  
+   3  0    0     0      0 0x00000000 0000  0000  
+   4  0    0     0      0 0x00000000 0000  0000  
+   5  0    0     0      0 0x00000000 0000  0000  
+   6  0    0     0      0 0x00000000 0000  0000  
+   7  0    0     0      0 0x00000000 0000  0000  
+   8  0    0     0      0 0x00000000 0000  0000  
+   9  0    0     0      0 0x00000000 0000  0000  
+  10  0    0     0      0 0x00000000 0000  1111  
+  11  0    0     0      0 0x00000000 0001  1111  
+  12  1    0     1      1 0xA5002800 0000  1110  
+  13  0    0     1      1 0xA5002800 0010  1110  HANDHSHAKE ch0 data=0xA5002800 tail=1 urg=1
+  14  1    1     1      1 0xA5012900 0000  1100  
+  15  0    1     1      1 0xA5012900 0100  1100  HANDHSHAKE ch1 data=0xA5012900 tail=1 urg=1
+  16  1    2     0      1 0xA5022A00 0000  1000  
+  17  0    2     0      1 0xA5022A00 1000  1000  HANDHSHAKE ch2 data=0xA5022A00 tail=1 urg=0
+  18  1    3     0      1 0xA5032B00 0000  0000  
+  19  0    3     0      1 0xA5032B00 0000  0000  HANDHSHAKE ch3 data=0xA5032B00 tail=1 urg=0
+  20  0    3     0      1 0xA5032B00 0000  0000  
+  21  0    3     0      1 0xA5032B00 0000  0000  
+  22  0    3     0      1 0xA5032B00 0000  0000  
+  23  0    3     0      1 0xA5032B00 0000  0000  
+  24  0    3     0      1 0xA5032B00 0000  0000  
+  25  0    3     0      1 0xA5032B00 0000  0000  
+  26  0    3     0      1 0xA5032B00 0000  0000  
+  27  0    3     0      1 0xA5032B00 0000  0000  
+  28  0    3     0      1 0xA5032B00 0000  0000  
+  29  0    3     0      1 0xA5032B00 0000  0000  
+  30  0    3     0      1 0xA5032B00 0000  0000  
+  31  0    3     0      1 0xA5032B00 0000  0000  
+  32  0    3     0      1 0xA5032B00 0000  0000  
+  33  0    3     0      1 0xA5032B00 0000  0000  
+  34  0    3     0      1 0xA5032B00 0000  0000  
+  35  0    3     0      1 0xA5032B00 0000  0000  
+  36  0    3     0      1 0xA5032B00 0000  0000  
+  37  0    3     0      1 0xA5032B00 0000  0000  
+  38  0    3     0      1 0xA5032B00 0000  0000  
+  39  0    3     0      1 0xA5032B00 0000  0000  
+  40  0    3     0      1 0xA5032B00 0000  1011  
+  41  0    3     0      1 0xA5032B00 1000  1011  
+  42  1    3     1      0 0xA5032C00 1000  1011  
+  43  1    3     1      1 0xA5032C01 0000  0011  HANDHSHAKE ch3 data=0xA5032C00 tail=0 urg=1
+  44  0    3     1      1 0xA5032C01 0001  0011  HANDHSHAKE ch3 data=0xA5032C01 tail=1 urg=1
+  45  1    0     0      1 0xA5002D00 0000  0010  
+  46  0    0     0      1 0xA5002D00 0010  0010  HANDHSHAKE ch0 data=0xA5002D00 tail=1 urg=0
+  47  1    1     0      1 0xA5012E00 0000  0000  
+  48  0    1     0      1 0xA5012E00 0000  0000  HANDHSHAKE ch1 data=0xA5012E00 tail=1 urg=0
+  49  0    1     0      1 0xA5012E00 0000  0000  
+  50  0    1     0      1 0xA5012E00 0000  0000  
+  51  0    1     0      1 0xA5012E00 0000  0000  
+  52  0    1     0      1 0xA5012E00 0000  0000  
+  53  0    1     0      1 0xA5012E00 0000  0000  
+  54  0    1     0      1 0xA5012E00 0000  0000  
+  55  0    1     0      1 0xA5012E00 0000  0000  
+  56  0    1     0      1 0xA5012E00 0000  0000  
+  57  0    1     0      1 0xA5012E00 0000  0000  
+  58  0    1     0      1 0xA5012E00 0000  0000  
+  59  0    1     0      1 0xA5012E00 0000  0000  
+  60  0    1     0      1 0xA5012E00 0000  0000  
+  61  0    1     0      1 0xA5012E00 0000  0000  
+  62  0    1     0      1 0xA5012E00 0000  0000  
+  63  0    1     0      1 0xA5012E00 0000  0000  
+  64  0    1     0      1 0xA5012E00 0000  0000  
+  65  0    1     0      1 0xA5012E00 0000  0000  
+  66  0    1     0      1 0xA5012E00 0000  0000  
+  67  0    1     0      1 0xA5012E00 0000  0000  
+  68  0    1     0      1 0xA5012E00 0000  0000  
+  69  0    1     0      1 0xA5012E00 0000  0000  
+  70  0    1     0      1 0xA5012E00 0000  0000  
+  71  0    1     0      1 0xA5012E00 0000  0000  
+  72  0    1     0      1 0xA5012E00 0000  0000  
+  73  0    1     0      1 0xA5012E00 0000  0000  
+  74  0    1     0      1 0xA5012E00 0000  0000  
+  75  0    1     0      1 0xA5012E00 0000  0000  
+  76  0    1     0      1 0xA5012E00 0000  0000  
+  77  0    1     0      1 0xA5012E00 0000  0000  
+  78  0    1     0      1 0xA5012E00 0000  0000  
+  79  0    1     0      1 0xA5012E00 0000  0000  
+  80  0    1     0      1 0xA5012E00 0000  0111  
+  81  0    1     0      1 0xA5012E00 0001  0111  
+  82  1    0     1      1 0xA5002F00 0000  0110  
+  83  0    0     1      1 0xA5002F00 0010  0110  HANDHSHAKE ch0 data=0xA5002F00 tail=1 urg=1
+  84  1    1     1      1 0xA5013000 0000  0100  
+  85  0    1     1      1 0xA5013000 0100  0100  HANDHSHAKE ch1 data=0xA5013000 tail=1 urg=1
+  86  1    2     0      1 0xA5023100 0000  0000  
+  87  0    2     0      1 0xA5023100 0000  0000  HANDHSHAKE ch2 data=0xA5023100 tail=1 urg=0
+  88  0    2     0      1 0xA5023100 0000  0000  
+  89  0    2     0      1 0xA5023100 0000  0000  
+  90  0    2     0      1 0xA5023100 0000  0000  
+  91  0    2     0      1 0xA5023100 0000  0000  
+  92  0    2     0      1 0xA5023100 0000  0000  
+  93  0    2     0      1 0xA5023100 0000  0000  
+  94  0    2     0      1 0xA5023100 0000  0000  
+  95  0    2     0      1 0xA5023100 0000  0000  
+
+Packet order / completion cycles (true tail handshakes):
+  #0 ch0 urg=1 len=1 first_out_cyc=13 tail_done_cyc=13
+  #1 ch1 urg=1 len=1 first_out_cyc=15 tail_done_cyc=15
+  #2 ch2 urg=0 len=1 first_out_cyc=17 tail_done_cyc=17
+  #3 ch3 urg=0 len=1 first_out_cyc=19 tail_done_cyc=19
+  #4 ch3 urg=1 len=2 first_out_cyc=43 tail_done_cyc=44
+  #5 ch0 urg=0 len=1 first_out_cyc=46 tail_done_cyc=46
+  #6 ch1 urg=0 len=1 first_out_cyc=48 tail_done_cyc=48
+  #7 ch0 urg=1 len=1 first_out_cyc=83 tail_done_cyc=83
+  #8 ch1 urg=1 len=1 first_out_cyc=85 tail_done_cyc=85
+  #9 ch2 urg=0 len=1 first_out_cyc=87 tail_done_cyc=87
+
+  [PASS] ingress_exact_ch0: ch0: ingress 3/3 beats
+  [PASS] ingress_exact_ch1: ch1: ingress 3/3 beats
+  [PASS] ingress_exact_ch2: ch2: ingress 2/2 beats
+  [PASS] ingress_exact_ch3: ch3: ingress 3/3 beats
+  [PASS] egress_provenance_order: all beats matched 1:1 in order
+  [PASS] packet_framing: 10 packets well-formed
+  [PASS] reset_no_valid_cyc1: cyc1 m_valid=0

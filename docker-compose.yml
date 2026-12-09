@@ -1,0 +1,26 @@
+services:
+  arbiter-sim-api:
+    build:
+      context: .
+      dockerfile: api/Dockerfile
+    image: gsb-arbiter-sim:latest
+    container_name: gsb-arbiter-sim
+    ports:
+      - "8080:8080"
+    volumes:
+      # Mount the RTL/sim/api source so edits are picked up without rebuilding
+      # (the image also COPYs them for standalone use).
+      - ./rtl:/app/rtl:ro
+      - ./tb:/app/tb:ro
+      - ./sim:/app/sim:ro
+      - ./api:/app/api:ro
+    environment:
+      - ARBITER_RTL=/app/rtl/arbiter.v
+      - GSB_BUILD=/tmp/gsb/build_api
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8080/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 20s
+    restart: unless-stopped

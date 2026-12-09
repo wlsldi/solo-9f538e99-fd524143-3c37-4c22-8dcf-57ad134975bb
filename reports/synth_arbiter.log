@@ -1,0 +1,1205 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.23 (git sha1 7ce5011c24b)
+
+
+-- Executing script file `/tmp/gsb/build/synth_arbiter.ys' --
+
+1. Executing Verilog-2005 frontend: /workspace/rtl/arbiter.v
+Parsing SystemVerilog input from `/workspace/rtl/arbiter.v' to AST representation.
+Generating RTLIL representation for module `\arbiter'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \arbiter
+
+2.2. Analyzing design hierarchy..
+Top module:  \arbiter
+Removed 0 unused modules.
+
+3. Executing PROC pass (convert processes to netlists).
+
+3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 14 switch rules as full_case in process $proc$/workspace/rtl/arbiter.v:177$422 in module arbiter.
+Marked 2 switch rules as full_case in process $proc$/workspace/rtl/arbiter.v:166$414 in module arbiter.
+Marked 32 switch rules as full_case in process $proc$/workspace/rtl/arbiter.v:116$27 in module arbiter.
+Removed a total of 0 dead cases.
+
+3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 48 assignments to connections.
+
+3.4. Executing PROC_INIT pass (extract init attributes).
+
+3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~50 debug messages>
+
+3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+     1/99: $7$lookahead\s_ready$421[3:0]$544
+     2/99: $7$bitselwrite$data$/workspace/rtl/arbiter.v:296$12[3:0]$539
+     3/99: $7$bitselwrite$mask$/workspace/rtl/arbiter.v:296$11[3:0]$538
+     4/99: $7$bitselwrite$sel$/workspace/rtl/arbiter.v:296$13[1:0]$540
+     5/99: $7$bitselwrite$sel$/workspace/rtl/arbiter.v:298$16[1:0]$543
+     6/99: $7$bitselwrite$data$/workspace/rtl/arbiter.v:298$15[3:0]$542
+     7/99: $7$bitselwrite$mask$/workspace/rtl/arbiter.v:298$14[3:0]$541
+     8/99: $6$lookahead\s_ready$421[3:0]$536
+     9/99: $6$bitselwrite$sel$/workspace/rtl/arbiter.v:298$16[1:0]$532
+    10/99: $6$bitselwrite$data$/workspace/rtl/arbiter.v:298$15[3:0]$531
+    11/99: $6$bitselwrite$mask$/workspace/rtl/arbiter.v:298$14[3:0]$530
+    12/99: $6$bitselwrite$sel$/workspace/rtl/arbiter.v:296$13[1:0]$529
+    13/99: $6$bitselwrite$data$/workspace/rtl/arbiter.v:296$12[3:0]$528
+    14/99: $6$bitselwrite$mask$/workspace/rtl/arbiter.v:296$11[3:0]$527
+    15/99: $6$bitselwrite$sel$/workspace/rtl/arbiter.v:300$19[1:0]$535
+    16/99: $6$bitselwrite$data$/workspace/rtl/arbiter.v:300$18[3:0]$534
+    17/99: $6$bitselwrite$mask$/workspace/rtl/arbiter.v:300$17[3:0]$533
+    18/99: $5$lookahead\s_ready$421[3:0]$516
+    19/99: $5$bitselwrite$data$/workspace/rtl/arbiter.v:289$9[3:0]$505
+    20/99: $5$bitselwrite$mask$/workspace/rtl/arbiter.v:289$8[3:0]$504
+    21/99: $5$bitselwrite$sel$/workspace/rtl/arbiter.v:289$10[1:0]$506
+    22/99: $5$bitselwrite$sel$/workspace/rtl/arbiter.v:300$19[1:0]$515
+    23/99: $5$bitselwrite$data$/workspace/rtl/arbiter.v:300$18[3:0]$514
+    24/99: $5$bitselwrite$mask$/workspace/rtl/arbiter.v:300$17[3:0]$513
+    25/99: $5$bitselwrite$sel$/workspace/rtl/arbiter.v:298$16[1:0]$512
+    26/99: $5$bitselwrite$data$/workspace/rtl/arbiter.v:298$15[3:0]$511
+    27/99: $5$bitselwrite$mask$/workspace/rtl/arbiter.v:298$14[3:0]$510
+    28/99: $5$bitselwrite$sel$/workspace/rtl/arbiter.v:296$13[1:0]$509
+    29/99: $5$bitselwrite$data$/workspace/rtl/arbiter.v:296$12[3:0]$508
+    30/99: $5$bitselwrite$mask$/workspace/rtl/arbiter.v:296$11[3:0]$507
+    31/99: $4$lookahead\s_ready$421[3:0]$502
+    32/99: $4$bitselwrite$sel$/workspace/rtl/arbiter.v:300$19[1:0]$501
+    33/99: $4$bitselwrite$data$/workspace/rtl/arbiter.v:300$18[3:0]$500
+    34/99: $4$bitselwrite$mask$/workspace/rtl/arbiter.v:300$17[3:0]$499
+    35/99: $4$bitselwrite$sel$/workspace/rtl/arbiter.v:298$16[1:0]$498
+    36/99: $4$bitselwrite$data$/workspace/rtl/arbiter.v:298$15[3:0]$497
+    37/99: $4$bitselwrite$mask$/workspace/rtl/arbiter.v:298$14[3:0]$496
+    38/99: $4$bitselwrite$sel$/workspace/rtl/arbiter.v:296$13[1:0]$495
+    39/99: $4$bitselwrite$data$/workspace/rtl/arbiter.v:296$12[3:0]$494
+    40/99: $4$bitselwrite$mask$/workspace/rtl/arbiter.v:296$11[3:0]$493
+    41/99: $4$bitselwrite$sel$/workspace/rtl/arbiter.v:289$10[1:0]$492
+    42/99: $4$bitselwrite$data$/workspace/rtl/arbiter.v:289$9[3:0]$491
+    43/99: $4$bitselwrite$mask$/workspace/rtl/arbiter.v:289$8[3:0]$490
+    44/99: $3$lookahead\s_ready$421[3:0]$489
+    45/99: $3$bitselwrite$sel$/workspace/rtl/arbiter.v:300$19[1:0]$488
+    46/99: $3$bitselwrite$data$/workspace/rtl/arbiter.v:300$18[3:0]$487
+    47/99: $3$bitselwrite$mask$/workspace/rtl/arbiter.v:300$17[3:0]$486
+    48/99: $3$bitselwrite$sel$/workspace/rtl/arbiter.v:298$16[1:0]$485
+    49/99: $3$bitselwrite$data$/workspace/rtl/arbiter.v:298$15[3:0]$484
+    50/99: $3$bitselwrite$mask$/workspace/rtl/arbiter.v:298$14[3:0]$483
+    51/99: $3$bitselwrite$sel$/workspace/rtl/arbiter.v:296$13[1:0]$482
+    52/99: $3$bitselwrite$data$/workspace/rtl/arbiter.v:296$12[3:0]$481
+    53/99: $3$bitselwrite$mask$/workspace/rtl/arbiter.v:296$11[3:0]$480
+    54/99: $3$bitselwrite$sel$/workspace/rtl/arbiter.v:289$10[1:0]$479
+    55/99: $3$bitselwrite$data$/workspace/rtl/arbiter.v:289$9[3:0]$478
+    56/99: $3$bitselwrite$mask$/workspace/rtl/arbiter.v:289$8[3:0]$477
+    57/99: $2$lookahead\s_ready$421[3:0]$469
+    58/99: $2$bitselwrite$sel$/workspace/rtl/arbiter.v:300$19[1:0]$468
+    59/99: $2$bitselwrite$data$/workspace/rtl/arbiter.v:300$18[3:0]$467
+    60/99: $2$bitselwrite$mask$/workspace/rtl/arbiter.v:300$17[3:0]$466
+    61/99: $2$bitselwrite$sel$/workspace/rtl/arbiter.v:298$16[1:0]$465
+    62/99: $2$bitselwrite$data$/workspace/rtl/arbiter.v:298$15[3:0]$464
+    63/99: $2$bitselwrite$mask$/workspace/rtl/arbiter.v:298$14[3:0]$463
+    64/99: $2$bitselwrite$sel$/workspace/rtl/arbiter.v:296$13[1:0]$462
+    65/99: $2$bitselwrite$data$/workspace/rtl/arbiter.v:296$12[3:0]$461
+    66/99: $2$bitselwrite$mask$/workspace/rtl/arbiter.v:296$11[3:0]$460
+    67/99: $2$bitselwrite$sel$/workspace/rtl/arbiter.v:289$10[1:0]$459
+    68/99: $2$bitselwrite$data$/workspace/rtl/arbiter.v:289$9[3:0]$458
+    69/99: $2$bitselwrite$mask$/workspace/rtl/arbiter.v:289$8[3:0]$457
+    70/99: $1$lookahead\s_ready$421[3:0]$448
+    71/99: $1$bitselwrite$sel$/workspace/rtl/arbiter.v:300$19[1:0]$447
+    72/99: $1$bitselwrite$data$/workspace/rtl/arbiter.v:300$18[3:0]$446
+    73/99: $1$bitselwrite$mask$/workspace/rtl/arbiter.v:300$17[3:0]$445
+    74/99: $1$bitselwrite$sel$/workspace/rtl/arbiter.v:298$16[1:0]$444
+    75/99: $1$bitselwrite$data$/workspace/rtl/arbiter.v:298$15[3:0]$443
+    76/99: $1$bitselwrite$mask$/workspace/rtl/arbiter.v:298$14[3:0]$442
+    77/99: $1$bitselwrite$sel$/workspace/rtl/arbiter.v:296$13[1:0]$441
+    78/99: $1$bitselwrite$data$/workspace/rtl/arbiter.v:296$12[3:0]$440
+    79/99: $1$bitselwrite$mask$/workspace/rtl/arbiter.v:296$11[3:0]$439
+    80/99: $1$bitselwrite$sel$/workspace/rtl/arbiter.v:289$10[1:0]$438
+    81/99: $1$bitselwrite$data$/workspace/rtl/arbiter.v:289$9[3:0]$437
+    82/99: $1$bitselwrite$mask$/workspace/rtl/arbiter.v:289$8[3:0]$436
+    83/99: $0\u_streak[1:0]
+    84/99: $0\n_ptr[1:0]
+    85/99: $0\u_ptr[1:0]
+    86/99: $0\tail_ing[0:0]
+    87/99: $0\active[0:0]
+    88/99: $0\g_ch[1:0]
+    89/99: $0\cnt[1:0]
+    90/99: $0\b_ch[1:0]
+    91/99: $0\b_urg[0:0]
+    92/99: $0\b_tail[0:0]
+    93/99: $0\b_data[31:0]
+    94/99: $0\b_valid[0:0]
+    95/99: $0\m_ch[1:0]
+    96/99: $0\m_urg[0:0]
+    97/99: $0\m_tail[0:0]
+    98/99: $0\m_data[31:0]
+    99/99: $0\m_valid[0:0]
+Creating decoders for process `\arbiter.$proc$/workspace/rtl/arbiter.v:166$414'.
+     1/2: $2\cnt_after[1:0]
+     2/2: $1\cnt_after[1:0]
+Creating decoders for process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+     1/193: $9\rr_pick$func$/workspace/rtl/arbiter.v:144$7.found[0:0]$403
+     2/193: $9\rr_pick$func$/workspace/rtl/arbiter.v:144$7.$result[1:0]$402
+     3/193: $8\rr_pick$func$/workspace/rtl/arbiter.v:144$7.found[0:0]$394
+     4/193: $8\rr_pick$func$/workspace/rtl/arbiter.v:144$7.$result[1:0]$393
+     5/193: $7\rr_pick$func$/workspace/rtl/arbiter.v:144$7.found[0:0]$385
+     6/193: $7\rr_pick$func$/workspace/rtl/arbiter.v:144$7.$result[1:0]$384
+     7/193: $6\rr_pick$func$/workspace/rtl/arbiter.v:144$7.found[0:0]$376
+     8/193: $6\rr_pick$func$/workspace/rtl/arbiter.v:144$7.$result[1:0]$375
+     9/193: $9\rr_pick$func$/workspace/rtl/arbiter.v:141$6.found[0:0]$367
+    10/193: $9\rr_pick$func$/workspace/rtl/arbiter.v:141$6.$result[1:0]$366
+    11/193: $8\rr_pick$func$/workspace/rtl/arbiter.v:141$6.found[0:0]$358
+    12/193: $8\rr_pick$func$/workspace/rtl/arbiter.v:141$6.$result[1:0]$357
+    13/193: $7\rr_pick$func$/workspace/rtl/arbiter.v:141$6.found[0:0]$349
+    14/193: $7\rr_pick$func$/workspace/rtl/arbiter.v:141$6.$result[1:0]$348
+    15/193: $6\rr_pick$func$/workspace/rtl/arbiter.v:141$6.found[0:0]$340
+    16/193: $6\rr_pick$func$/workspace/rtl/arbiter.v:141$6.$result[1:0]$339
+    17/193: $8\sel_urg[0:0]
+    18/193: $8\sel[1:0]
+    19/193: $5\rr_pick$func$/workspace/rtl/arbiter.v:141$6.k[31:0]$327
+    20/193: $5\rr_pick$func$/workspace/rtl/arbiter.v:141$6.found[0:0]$328
+    21/193: $5\rr_pick$func$/workspace/rtl/arbiter.v:141$6.$result[1:0]$324
+    22/193: $5\rr_pick$func$/workspace/rtl/arbiter.v:141$6.req[3:0]$326
+    23/193: $5\rr_pick$func$/workspace/rtl/arbiter.v:141$6.ptr[1:0]$325
+    24/193: $5\rr_pick$func$/workspace/rtl/arbiter.v:144$7.found[0:0]$333
+    25/193: $5\rr_pick$func$/workspace/rtl/arbiter.v:144$7.k[31:0]$332
+    26/193: $5\rr_pick$func$/workspace/rtl/arbiter.v:144$7.req[3:0]$331
+    27/193: $5\rr_pick$func$/workspace/rtl/arbiter.v:144$7.ptr[1:0]$330
+    28/193: $5\rr_pick$func$/workspace/rtl/arbiter.v:144$7.$result[1:0]$329
+    29/193: $8\rr_pick$func$/workspace/rtl/arbiter.v:138$5.found[0:0]$321
+    30/193: $8\rr_pick$func$/workspace/rtl/arbiter.v:138$5.$result[1:0]$320
+    31/193: $7\rr_pick$func$/workspace/rtl/arbiter.v:138$5.found[0:0]$312
+    32/193: $7\rr_pick$func$/workspace/rtl/arbiter.v:138$5.$result[1:0]$311
+    33/193: $6\rr_pick$func$/workspace/rtl/arbiter.v:138$5.found[0:0]$303
+    34/193: $6\rr_pick$func$/workspace/rtl/arbiter.v:138$5.$result[1:0]$302
+    35/193: $5\rr_pick$func$/workspace/rtl/arbiter.v:138$5.found[0:0]$294
+    36/193: $5\rr_pick$func$/workspace/rtl/arbiter.v:138$5.$result[1:0]$293
+    37/193: $7\sel_urg[0:0]
+    38/193: $7\sel[1:0]
+    39/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:138$5.k[31:0]$276
+    40/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:138$5.found[0:0]$277
+    41/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:138$5.$result[1:0]$273
+    42/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:138$5.req[3:0]$275
+    43/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:138$5.ptr[1:0]$274
+    44/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:144$7.found[0:0]$287
+    45/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:144$7.k[31:0]$286
+    46/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:144$7.req[3:0]$285
+    47/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:144$7.ptr[1:0]$284
+    48/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:144$7.$result[1:0]$283
+    49/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:141$6.found[0:0]$282
+    50/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:141$6.k[31:0]$281
+    51/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:141$6.req[3:0]$280
+    52/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:141$6.ptr[1:0]$279
+    53/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:141$6.$result[1:0]$278
+    54/193: $4\do_sel[0:0]
+    55/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:144$7.found[0:0]$270
+    56/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:144$7.k[31:0]$269
+    57/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:144$7.req[3:0]$268
+    58/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:144$7.ptr[1:0]$267
+    59/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:144$7.$result[1:0]$266
+    60/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:141$6.found[0:0]$265
+    61/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:141$6.k[31:0]$264
+    62/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:141$6.req[3:0]$263
+    63/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:141$6.ptr[1:0]$262
+    64/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:141$6.$result[1:0]$261
+    65/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:138$5.found[0:0]$260
+    66/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:138$5.k[31:0]$259
+    67/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:138$5.req[3:0]$258
+    68/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:138$5.ptr[1:0]$257
+    69/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:138$5.$result[1:0]$256
+    70/193: $6\sel_urg[0:0]
+    71/193: $6\sel[1:0]
+    72/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:144$7.found[0:0]$254
+    73/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:144$7.k[31:0]$253
+    74/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:144$7.req[3:0]$252
+    75/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:144$7.ptr[1:0]$251
+    76/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:144$7.$result[1:0]$250
+    77/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:141$6.found[0:0]$249
+    78/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:141$6.k[31:0]$248
+    79/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:141$6.req[3:0]$247
+    80/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:141$6.ptr[1:0]$246
+    81/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:141$6.$result[1:0]$245
+    82/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:138$5.found[0:0]$244
+    83/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:138$5.k[31:0]$243
+    84/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:138$5.req[3:0]$242
+    85/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:138$5.ptr[1:0]$241
+    86/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:138$5.$result[1:0]$240
+    87/193: $5\sel_urg[0:0]
+    88/193: $5\sel[1:0]
+    89/193: $3\do_sel[0:0]
+    90/193: $8\rr_pick$func$/workspace/rtl/arbiter.v:130$4.found[0:0]$237
+    91/193: $8\rr_pick$func$/workspace/rtl/arbiter.v:130$4.$result[1:0]$236
+    92/193: $7\rr_pick$func$/workspace/rtl/arbiter.v:130$4.found[0:0]$228
+    93/193: $7\rr_pick$func$/workspace/rtl/arbiter.v:130$4.$result[1:0]$227
+    94/193: $6\rr_pick$func$/workspace/rtl/arbiter.v:130$4.found[0:0]$219
+    95/193: $6\rr_pick$func$/workspace/rtl/arbiter.v:130$4.$result[1:0]$218
+    96/193: $5\rr_pick$func$/workspace/rtl/arbiter.v:130$4.found[0:0]$210
+    97/193: $5\rr_pick$func$/workspace/rtl/arbiter.v:130$4.$result[1:0]$209
+    98/193: $8\rr_pick$func$/workspace/rtl/arbiter.v:127$3.found[0:0]$201
+    99/193: $8\rr_pick$func$/workspace/rtl/arbiter.v:127$3.$result[1:0]$200
+   100/193: $7\rr_pick$func$/workspace/rtl/arbiter.v:127$3.found[0:0]$192
+   101/193: $7\rr_pick$func$/workspace/rtl/arbiter.v:127$3.$result[1:0]$191
+   102/193: $6\rr_pick$func$/workspace/rtl/arbiter.v:127$3.found[0:0]$183
+   103/193: $6\rr_pick$func$/workspace/rtl/arbiter.v:127$3.$result[1:0]$182
+   104/193: $5\rr_pick$func$/workspace/rtl/arbiter.v:127$3.found[0:0]$174
+   105/193: $5\rr_pick$func$/workspace/rtl/arbiter.v:127$3.$result[1:0]$173
+   106/193: $4\sel_urg[0:0]
+   107/193: $4\sel[1:0]
+   108/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:127$3.k[31:0]$161
+   109/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:127$3.found[0:0]$162
+   110/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:127$3.$result[1:0]$158
+   111/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:127$3.req[3:0]$160
+   112/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:127$3.ptr[1:0]$159
+   113/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:130$4.found[0:0]$167
+   114/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:130$4.k[31:0]$166
+   115/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:130$4.req[3:0]$165
+   116/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:130$4.ptr[1:0]$164
+   117/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:130$4.$result[1:0]$163
+   118/193: $7\rr_pick$func$/workspace/rtl/arbiter.v:124$2.found[0:0]$155
+   119/193: $7\rr_pick$func$/workspace/rtl/arbiter.v:124$2.$result[1:0]$154
+   120/193: $6\rr_pick$func$/workspace/rtl/arbiter.v:124$2.found[0:0]$146
+   121/193: $6\rr_pick$func$/workspace/rtl/arbiter.v:124$2.$result[1:0]$145
+   122/193: $5\rr_pick$func$/workspace/rtl/arbiter.v:124$2.found[0:0]$137
+   123/193: $5\rr_pick$func$/workspace/rtl/arbiter.v:124$2.$result[1:0]$136
+   124/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:124$2.found[0:0]$128
+   125/193: $4\rr_pick$func$/workspace/rtl/arbiter.v:124$2.$result[1:0]$127
+   126/193: $3\sel_urg[0:0]
+   127/193: $3\sel[1:0]
+   128/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:124$2.k[31:0]$110
+   129/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:124$2.found[0:0]$111
+   130/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:124$2.$result[1:0]$107
+   131/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:124$2.req[3:0]$109
+   132/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:124$2.ptr[1:0]$108
+   133/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:130$4.found[0:0]$121
+   134/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:130$4.k[31:0]$120
+   135/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:130$4.req[3:0]$119
+   136/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:130$4.ptr[1:0]$118
+   137/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:130$4.$result[1:0]$117
+   138/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:127$3.found[0:0]$116
+   139/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:127$3.k[31:0]$115
+   140/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:127$3.req[3:0]$114
+   141/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:127$3.ptr[1:0]$113
+   142/193: $3\rr_pick$func$/workspace/rtl/arbiter.v:127$3.$result[1:0]$112
+   143/193: $2\do_sel[0:0]
+   144/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:130$4.found[0:0]$104
+   145/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:130$4.k[31:0]$103
+   146/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:130$4.req[3:0]$102
+   147/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:130$4.ptr[1:0]$101
+   148/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:130$4.$result[1:0]$100
+   149/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:127$3.found[0:0]$99
+   150/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:127$3.k[31:0]$98
+   151/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:127$3.req[3:0]$97
+   152/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:127$3.ptr[1:0]$96
+   153/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:127$3.$result[1:0]$95
+   154/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:124$2.found[0:0]$94
+   155/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:124$2.k[31:0]$93
+   156/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:124$2.req[3:0]$92
+   157/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:124$2.ptr[1:0]$91
+   158/193: $2\rr_pick$func$/workspace/rtl/arbiter.v:124$2.$result[1:0]$90
+   159/193: $2\sel_urg[0:0]
+   160/193: $2\sel[1:0]
+   161/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:130$4.found[0:0]$73
+   162/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:130$4.k[31:0]$72
+   163/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:130$4.req[3:0]$71
+   164/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:130$4.ptr[1:0]$70
+   165/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:130$4.$result[1:0]$69
+   166/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:127$3.found[0:0]$68
+   167/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:127$3.k[31:0]$67
+   168/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:127$3.req[3:0]$66
+   169/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:127$3.ptr[1:0]$65
+   170/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:127$3.$result[1:0]$64
+   171/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:124$2.found[0:0]$63
+   172/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:124$2.k[31:0]$62
+   173/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:124$2.req[3:0]$61
+   174/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:124$2.ptr[1:0]$60
+   175/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:124$2.$result[1:0]$59
+   176/193: $1\sel_urg[0:0]
+   177/193: $1\sel[1:0]
+   178/193: $1\do_sel[0:0]
+   179/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:144$7.found[0:0]$88
+   180/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:144$7.k[31:0]$87
+   181/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:144$7.req[3:0]$86
+   182/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:144$7.ptr[1:0]$85
+   183/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:144$7.$result[1:0]$84
+   184/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:141$6.found[0:0]$83
+   185/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:141$6.k[31:0]$82
+   186/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:141$6.req[3:0]$81
+   187/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:141$6.ptr[1:0]$80
+   188/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:141$6.$result[1:0]$79
+   189/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:138$5.found[0:0]$78
+   190/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:138$5.k[31:0]$77
+   191/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:138$5.req[3:0]$76
+   192/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:138$5.ptr[1:0]$75
+   193/193: $1\rr_pick$func$/workspace/rtl/arbiter.v:138$5.$result[1:0]$74
+
+3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\arbiter.\cnt_after' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:166$414'.
+No latch inferred for signal `\arbiter.\do_sel' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\sel' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\sel_urg' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:124$2.$result' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:124$2.ptr' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:124$2.req' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:124$2.k' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:124$2.found' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:127$3.$result' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:127$3.ptr' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:127$3.req' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:127$3.k' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:127$3.found' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:130$4.$result' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:130$4.ptr' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:130$4.req' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:130$4.k' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:130$4.found' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:138$5.$result' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:138$5.ptr' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:138$5.req' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:138$5.k' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:138$5.found' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:141$6.$result' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:141$6.ptr' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:141$6.req' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:141$6.k' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:141$6.found' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:144$7.$result' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:144$7.ptr' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:144$7.req' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:144$7.k' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+No latch inferred for signal `\arbiter.\rr_pick$func$/workspace/rtl/arbiter.v:144$7.found' from process `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+
+3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\arbiter.\s_ready' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3647' with positive edge clock.
+Creating register for signal `\arbiter.\m_valid' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3648' with positive edge clock.
+Creating register for signal `\arbiter.\m_data' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3649' with positive edge clock.
+Creating register for signal `\arbiter.\m_tail' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3650' with positive edge clock.
+Creating register for signal `\arbiter.\m_urg' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3651' with positive edge clock.
+Creating register for signal `\arbiter.\m_ch' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3652' with positive edge clock.
+Creating register for signal `\arbiter.\b_valid' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3653' with positive edge clock.
+Creating register for signal `\arbiter.\b_data' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3654' with positive edge clock.
+Creating register for signal `\arbiter.\b_tail' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3655' with positive edge clock.
+Creating register for signal `\arbiter.\b_urg' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3656' with positive edge clock.
+Creating register for signal `\arbiter.\b_ch' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3657' with positive edge clock.
+Creating register for signal `\arbiter.\cnt' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3658' with positive edge clock.
+Creating register for signal `\arbiter.\g_ch' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3659' with positive edge clock.
+Creating register for signal `\arbiter.\active' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3660' with positive edge clock.
+Creating register for signal `\arbiter.\tail_ing' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3661' with positive edge clock.
+Creating register for signal `\arbiter.\u_ptr' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3662' with positive edge clock.
+Creating register for signal `\arbiter.\n_ptr' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3663' with positive edge clock.
+Creating register for signal `\arbiter.\u_streak' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3664' with positive edge clock.
+Creating register for signal `\arbiter.$bitselwrite$mask$/workspace/rtl/arbiter.v:289$8' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3665' with positive edge clock.
+Creating register for signal `\arbiter.$bitselwrite$data$/workspace/rtl/arbiter.v:289$9' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3666' with positive edge clock.
+Creating register for signal `\arbiter.$bitselwrite$sel$/workspace/rtl/arbiter.v:289$10' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3667' with positive edge clock.
+Creating register for signal `\arbiter.$bitselwrite$mask$/workspace/rtl/arbiter.v:296$11' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3668' with positive edge clock.
+Creating register for signal `\arbiter.$bitselwrite$data$/workspace/rtl/arbiter.v:296$12' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3669' with positive edge clock.
+Creating register for signal `\arbiter.$bitselwrite$sel$/workspace/rtl/arbiter.v:296$13' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3670' with positive edge clock.
+Creating register for signal `\arbiter.$bitselwrite$mask$/workspace/rtl/arbiter.v:298$14' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3671' with positive edge clock.
+Creating register for signal `\arbiter.$bitselwrite$data$/workspace/rtl/arbiter.v:298$15' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3672' with positive edge clock.
+Creating register for signal `\arbiter.$bitselwrite$sel$/workspace/rtl/arbiter.v:298$16' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3673' with positive edge clock.
+Creating register for signal `\arbiter.$bitselwrite$mask$/workspace/rtl/arbiter.v:300$17' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3674' with positive edge clock.
+Creating register for signal `\arbiter.$bitselwrite$data$/workspace/rtl/arbiter.v:300$18' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3675' with positive edge clock.
+Creating register for signal `\arbiter.$bitselwrite$sel$/workspace/rtl/arbiter.v:300$19' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3676' with positive edge clock.
+Creating register for signal `\arbiter.$lookahead\s_ready$421' using process `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+  created $dff cell `$procdff$3677' with positive edge clock.
+
+3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 16 empty switches in `\arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+Removing empty process `arbiter.$proc$/workspace/rtl/arbiter.v:177$422'.
+Found and cleaned up 2 empty switches in `\arbiter.$proc$/workspace/rtl/arbiter.v:166$414'.
+Removing empty process `arbiter.$proc$/workspace/rtl/arbiter.v:166$414'.
+Found and cleaned up 32 empty switches in `\arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+Removing empty process `arbiter.$proc$/workspace/rtl/arbiter.v:116$27'.
+Cleaned up 50 empty switches.
+
+3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module arbiter.
+<suppressed ~232 debug messages>
+
+4. Executing OPT pass (performing simple optimizations).
+
+4.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module arbiter.
+<suppressed ~889 debug messages>
+
+4.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\arbiter'.
+<suppressed ~492 debug messages>
+Removed a total of 164 cells.
+
+4.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \arbiter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port A of cell $procmux$1624: \b_valid -> 1'0
+      Replacing known input bits on port B of cell $procmux$1718: \m_valid -> 1'1
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$739.
+    dead port 2/2 on $mux $procmux$739.
+    dead port 1/2 on $mux $procmux$1278.
+    dead port 2/2 on $mux $procmux$1278.
+    dead port 1/2 on $mux $procmux$1323.
+    dead port 2/2 on $mux $procmux$1323.
+    dead port 1/2 on $mux $procmux$1359.
+    dead port 2/2 on $mux $procmux$1359.
+    dead port 1/2 on $mux $procmux$1287.
+    dead port 2/2 on $mux $procmux$1287.
+    dead port 1/2 on $mux $procmux$701.
+    dead port 2/2 on $mux $procmux$701.
+    dead port 1/2 on $mux $procmux$680.
+    dead port 2/2 on $mux $procmux$680.
+    dead port 1/2 on $mux $procmux$659.
+    dead port 2/2 on $mux $procmux$659.
+    dead port 1/2 on $mux $procmux$1260.
+    dead port 2/2 on $mux $procmux$1260.
+    dead port 1/2 on $mux $procmux$1269.
+    dead port 2/2 on $mux $procmux$1269.
+    dead port 1/2 on $mux $procmux$638.
+    dead port 2/2 on $mux $procmux$638.
+    dead port 1/2 on $mux $procmux$617.
+    dead port 2/2 on $mux $procmux$617.
+    dead port 1/2 on $mux $procmux$596.
+    dead port 2/2 on $mux $procmux$596.
+    dead port 1/2 on $mux $procmux$1374.
+    dead port 2/2 on $mux $procmux$1374.
+    dead port 1/2 on $mux $procmux$829.
+    dead port 2/2 on $mux $procmux$829.
+    dead port 1/2 on $mux $procmux$1036.
+    dead port 2/2 on $mux $procmux$1036.
+    dead port 1/2 on $mux $procmux$1227.
+    dead port 2/2 on $mux $procmux$1227.
+    dead port 1/2 on $mux $procmux$1422.
+    dead port 2/2 on $mux $procmux$1422.
+    dead port 1/2 on $mux $procmux$847.
+    dead port 2/2 on $mux $procmux$847.
+    dead port 1/2 on $mux $procmux$1021.
+    dead port 2/2 on $mux $procmux$1021.
+    dead port 1/2 on $mux $procmux$1215.
+    dead port 2/2 on $mux $procmux$1215.
+    dead port 1/2 on $mux $procmux$1203.
+    dead port 2/2 on $mux $procmux$1203.
+    dead port 1/2 on $mux $procmux$1239.
+    dead port 2/2 on $mux $procmux$1239.
+    dead port 1/2 on $mux $procmux$1482.
+    dead port 2/2 on $mux $procmux$1482.
+    dead port 1/2 on $mux $procmux$1006.
+    dead port 2/2 on $mux $procmux$1006.
+    dead port 1/2 on $mux $procmux$1191.
+    dead port 2/2 on $mux $procmux$1191.
+    dead port 1/2 on $mux $procmux$1398.
+    dead port 2/2 on $mux $procmux$1398.
+    dead port 1/2 on $mux $procmux$1392.
+    dead port 2/2 on $mux $procmux$1392.
+    dead port 1/2 on $mux $procmux$1479.
+    dead port 2/2 on $mux $procmux$1479.
+    dead port 1/2 on $mux $procmux$1476.
+    dead port 2/2 on $mux $procmux$1476.
+    dead port 1/2 on $mux $procmux$1386.
+    dead port 2/2 on $mux $procmux$1386.
+    dead port 1/2 on $mux $procmux$1179.
+    dead port 2/2 on $mux $procmux$1179.
+    dead port 1/2 on $mux $procmux$1341.
+    dead port 2/2 on $mux $procmux$1341.
+    dead port 1/2 on $mux $procmux$1440.
+    dead port 2/2 on $mux $procmux$1440.
+    dead port 1/2 on $mux $procmux$1167.
+    dead port 2/2 on $mux $procmux$1167.
+    dead port 1/2 on $mux $procmux$991.
+    dead port 2/2 on $mux $procmux$991.
+    dead port 1/2 on $mux $procmux$775.
+    dead port 2/2 on $mux $procmux$775.
+    dead port 1/2 on $mux $procmux$1380.
+    dead port 2/2 on $mux $procmux$1380.
+    dead port 1/2 on $mux $procmux$1155.
+    dead port 2/2 on $mux $procmux$1155.
+    dead port 1/2 on $mux $procmux$976.
+    dead port 2/2 on $mux $procmux$976.
+    dead port 1/2 on $mux $procmux$1143.
+    dead port 2/2 on $mux $procmux$1143.
+    dead port 1/2 on $mux $procmux$1131.
+    dead port 2/2 on $mux $procmux$1131.
+    dead port 1/2 on $mux $procmux$1305.
+    dead port 2/2 on $mux $procmux$1305.
+    dead port 1/2 on $mux $procmux$1434.
+    dead port 2/2 on $mux $procmux$1434.
+    dead port 1/2 on $mux $procmux$811.
+    dead port 2/2 on $mux $procmux$811.
+    dead port 1/2 on $mux $procmux$961.
+    dead port 2/2 on $mux $procmux$961.
+    dead port 1/2 on $mux $procmux$883.
+    dead port 2/2 on $mux $procmux$883.
+    dead port 1/2 on $mux $procmux$1332.
+    dead port 2/2 on $mux $procmux$1332.
+    dead port 1/2 on $mux $procmux$1314.
+    dead port 2/2 on $mux $procmux$1314.
+    dead port 1/2 on $mux $procmux$1119.
+    dead port 2/2 on $mux $procmux$1119.
+    dead port 1/2 on $mux $procmux$1428.
+    dead port 2/2 on $mux $procmux$1428.
+    dead port 1/2 on $mux $procmux$1350.
+    dead port 2/2 on $mux $procmux$1350.
+    dead port 1/2 on $mux $procmux$1107.
+    dead port 2/2 on $mux $procmux$1107.
+    dead port 1/2 on $mux $procmux$757.
+    dead port 2/2 on $mux $procmux$757.
+    dead port 1/2 on $mux $procmux$1458.
+    dead port 2/2 on $mux $procmux$1458.
+    dead port 1/2 on $mux $procmux$946.
+    dead port 2/2 on $mux $procmux$946.
+    dead port 1/2 on $mux $procmux$1455.
+    dead port 2/2 on $mux $procmux$1455.
+    dead port 1/2 on $mux $procmux$1296.
+    dead port 2/2 on $mux $procmux$1296.
+    dead port 1/2 on $mux $procmux$1452.
+    dead port 2/2 on $mux $procmux$1452.
+    dead port 1/2 on $mux $procmux$1449.
+    dead port 2/2 on $mux $procmux$1449.
+    dead port 1/2 on $mux $procmux$1416.
+    dead port 2/2 on $mux $procmux$1416.
+    dead port 1/2 on $mux $procmux$1081.
+    dead port 2/2 on $mux $procmux$1081.
+    dead port 1/2 on $mux $procmux$931.
+    dead port 2/2 on $mux $procmux$931.
+    dead port 1/2 on $mux $procmux$865.
+    dead port 2/2 on $mux $procmux$865.
+    dead port 1/2 on $mux $procmux$1410.
+    dead port 2/2 on $mux $procmux$1410.
+    dead port 1/2 on $mux $procmux$793.
+    dead port 2/2 on $mux $procmux$793.
+    dead port 1/2 on $mux $procmux$1404.
+    dead port 2/2 on $mux $procmux$1404.
+    dead port 1/2 on $mux $procmux$1066.
+    dead port 2/2 on $mux $procmux$1066.
+    dead port 1/2 on $mux $procmux$916.
+    dead port 2/2 on $mux $procmux$916.
+    dead port 1/2 on $mux $procmux$1473.
+    dead port 2/2 on $mux $procmux$1473.
+    dead port 1/2 on $mux $procmux$1470.
+    dead port 2/2 on $mux $procmux$1470.
+    dead port 1/2 on $mux $procmux$1467.
+    dead port 2/2 on $mux $procmux$1467.
+    dead port 1/2 on $mux $procmux$1051.
+    dead port 2/2 on $mux $procmux$1051.
+    dead port 1/2 on $mux $procmux$1464.
+    dead port 2/2 on $mux $procmux$1464.
+    dead port 1/2 on $mux $procmux$1461.
+    dead port 2/2 on $mux $procmux$1461.
+Removed 150 multiplexer ports.
+<suppressed ~26 debug messages>
+
+4.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \arbiter.
+    Consolidated identical input bits for $mux cell $procmux$1624:
+      Old ports: A=1'0, B=1'0, Y=$procmux$1624_Y
+      New connections: $procmux$1624_Y = 1'0
+    Consolidated identical input bits for $mux cell $procmux$1718:
+      Old ports: A=1'1, B=1'1, Y=$procmux$1718_Y
+      New connections: $procmux$1718_Y = 1'1
+  Optimizing cells in module \arbiter.
+Performed a total of 2 changes.
+
+4.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\arbiter'.
+<suppressed ~69 debug messages>
+Removed a total of 23 cells.
+
+4.6. Executing OPT_SHARE pass.
+
+4.7. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$3650 ($dff) from module arbiter (D = $procmux$1692_Y, Q = \m_tail, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$3681 ($sdff) from module arbiter (D = $procmux$1692_Y, Q = \m_tail).
+Adding SRST signal on $procdff$3651 ($dff) from module arbiter (D = $procmux$1672_Y, Q = \m_urg, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$3691 ($sdff) from module arbiter (D = $procmux$1672_Y, Q = \m_urg).
+Adding SRST signal on $procdff$3661 ($dff) from module arbiter (D = $procmux$1518_Y, Q = \tail_ing, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$3701 ($sdff) from module arbiter (D = $procmux$1513_Y, Q = \tail_ing).
+Adding SRST signal on $procdff$3664 ($dff) from module arbiter (D = $procmux$1488_Y, Q = \u_streak, rval = 2'00).
+Adding EN signal on $auto$ff.cc:266:slice$3709 ($sdff) from module arbiter (D = $procmux$1486_Y, Q = \u_streak).
+Adding SRST signal on $procdff$3662 ($dff) from module arbiter (D = $procmux$1506_Y, Q = \u_ptr, rval = 2'00).
+Adding EN signal on $auto$ff.cc:266:slice$3711 ($sdff) from module arbiter (D = $add$/workspace/rtl/arbiter.v:274$471_Y, Q = \u_ptr).
+Adding SRST signal on $procdff$3660 ($dff) from module arbiter (D = $procmux$1530_Y, Q = \active, rval = 1'0).
+Adding SRST signal on $procdff$3656 ($dff) from module arbiter (D = $procmux$1578_Y, Q = \b_urg, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$3716 ($sdff) from module arbiter (D = $procmux$1578_Y, Q = \b_urg).
+Adding SRST signal on $procdff$3653 ($dff) from module arbiter (D = $procmux$1632_Y, Q = \b_valid, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$3728 ($sdff) from module arbiter (D = $procmux$1632_Y, Q = \b_valid).
+Adding SRST signal on $procdff$3652 ($dff) from module arbiter (D = $procmux$1652_Y, Q = \m_ch, rval = 2'00).
+Adding EN signal on $auto$ff.cc:266:slice$3736 ($sdff) from module arbiter (D = $procmux$1652_Y, Q = \m_ch).
+Adding SRST signal on $procdff$3655 ($dff) from module arbiter (D = $procmux$1595_Y, Q = \b_tail, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$3746 ($sdff) from module arbiter (D = $procmux$1595_Y, Q = \b_tail).
+Adding SRST signal on $procdff$3658 ($dff) from module arbiter (D = $procmux$1544_Y, Q = \cnt, rval = 2'00).
+Adding SRST signal on $procdff$3649 ($dff) from module arbiter (D = $procmux$1712_Y, Q = \m_data, rval = 0).
+Adding EN signal on $auto$ff.cc:266:slice$3759 ($sdff) from module arbiter (D = $procmux$1712_Y, Q = \m_data).
+Adding SRST signal on $procdff$3657 ($dff) from module arbiter (D = $procmux$1561_Y, Q = \b_ch, rval = 2'00).
+Adding EN signal on $auto$ff.cc:266:slice$3769 ($sdff) from module arbiter (D = $procmux$1561_Y, Q = \b_ch).
+Adding SRST signal on $procdff$3659 ($dff) from module arbiter (D = $procmux$1536_Y, Q = \g_ch, rval = 2'00).
+Adding EN signal on $auto$ff.cc:266:slice$3781 ($sdff) from module arbiter (D = \sel, Q = \g_ch).
+Adding SRST signal on $procdff$3654 ($dff) from module arbiter (D = $procmux$1612_Y, Q = \b_data, rval = 0).
+Adding EN signal on $auto$ff.cc:266:slice$3783 ($sdff) from module arbiter (D = $procmux$1612_Y, Q = \b_data).
+Adding SRST signal on $procdff$3648 ($dff) from module arbiter (D = $procmux$1731_Y, Q = \m_valid, rval = 1'0).
+Adding SRST signal on $procdff$3647 ($dff) from module arbiter (D = $2$lookahead\s_ready$421[3:0]$469, Q = \s_ready, rval = 4'0000).
+Adding SRST signal on $procdff$3663 ($dff) from module arbiter (D = $procmux$1497_Y, Q = \n_ptr, rval = 2'00).
+Adding EN signal on $auto$ff.cc:266:slice$3797 ($sdff) from module arbiter (D = $add$/workspace/rtl/arbiter.v:277$475_Y, Q = \n_ptr).
+Setting constant 1-bit at position 0 on $procdff$3666 ($dff) from module arbiter.
+Setting constant 1-bit at position 1 on $procdff$3666 ($dff) from module arbiter.
+Setting constant 1-bit at position 2 on $procdff$3666 ($dff) from module arbiter.
+Setting constant 1-bit at position 3 on $procdff$3666 ($dff) from module arbiter.
+Setting constant 1-bit at position 0 on $procdff$3667 ($dff) from module arbiter.
+Setting constant 1-bit at position 1 on $procdff$3667 ($dff) from module arbiter.
+
+4.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \arbiter..
+Removed 32 unused cells and 2526 unused wires.
+<suppressed ~33 debug messages>
+
+4.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module arbiter.
+<suppressed ~45 debug messages>
+
+4.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \arbiter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~16 debug messages>
+
+4.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \arbiter.
+Performed a total of 0 changes.
+
+4.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\arbiter'.
+<suppressed ~87 debug messages>
+Removed a total of 29 cells.
+
+4.14. Executing OPT_SHARE pass.
+
+4.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \arbiter..
+Removed 0 unused cells and 63 unused wires.
+<suppressed ~1 debug messages>
+
+4.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module arbiter.
+
+4.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \arbiter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~16 debug messages>
+
+4.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \arbiter.
+Performed a total of 0 changes.
+
+4.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\arbiter'.
+Removed a total of 0 cells.
+
+4.22. Executing OPT_SHARE pass.
+
+4.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \arbiter..
+
+4.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module arbiter.
+
+4.26. Finished OPT passes. (There is nothing left to do.)
+
+5. Executing TECHMAP pass (map to technology primitives).
+
+5.1. Executing Verilog-2005 frontend: /home/node/eda/root/usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/home/node/eda/root/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+5.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $logic_and.
+Using template $paramod$constmap:1ef046be63c9541309f2f19c4ef998a798f64488$paramod$7fe1424d9d826b3a6286885bc851fafa5143be2b\_90_shift_shiftx for cells of type $shiftx.
+Using extmapper simplemap for cells of type $logic_not.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=1:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=1:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=1:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $paramod$constmap:892e41ba4d13c2b8dc9181bbafe5e481be059bd8$paramod$18165c69d17773edaac32bb2c55b5b17e1f31f6e\_90_shift_shiftx for cells of type $shiftx.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $paramod$constmap:6f839b88a62e7966712adf872dbe4c4a5cbcd49f$paramod$7b0bb309dce042ecaf2e0bfa495da988fc49fdf1\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Running "alumacc" on wrapper $extern:wrap:$le:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$le:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$le:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $or.
+Using template $paramod$constmap:b6d5011a111b4ca40e652509ef75e544f6e863e2$paramod$7f1320bf706f65f3ab57d088c03383e114ba1a8e\_90_shift_shiftx for cells of type $shift.
+Running "alumacc" on wrapper $extern:wrap:$neg:A_SIGNED=1:A_WIDTH=32:Y_WIDTH=32:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$neg:A_SIGNED=1:A_WIDTH=32:Y_WIDTH=32:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$neg:A_SIGNED=1:A_WIDTH=32:Y_WIDTH=32:394426c56d1a028ba8fdd5469b163e04011def47.
+Analyzing pattern of constant bits for this cell:
+  Constant input on bit 0 of port A: 1'0
+Creating constmapped module `$paramod$constmap:9765f9dcdfc0f6ca1c3e550e5cfd8c586a7470af$paramod$7f1320bf706f65f3ab57d088c03383e114ba1a8e\_90_shift_shiftx'.
+
+5.33. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$constmap:9765f9dcdfc0f6ca1c3e550e5cfd8c586a7470af$paramod$7f1320bf706f65f3ab57d088c03383e114ba1a8e\_90_shift_shiftx..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$4218.
+    dead port 2/2 on $mux $procmux$4212.
+    dead port 2/2 on $mux $procmux$4206.
+Removed 3 multiplexer ports.
+<suppressed ~995 debug messages>
+
+5.34. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$constmap:9765f9dcdfc0f6ca1c3e550e5cfd8c586a7470af$paramod$7f1320bf706f65f3ab57d088c03383e114ba1a8e\_90_shift_shiftx.
+<suppressed ~35 debug messages>
+Removed 55 unused cells and 69 unused wires.
+Using template $paramod$constmap:9765f9dcdfc0f6ca1c3e550e5cfd8c586a7470af$paramod$7f1320bf706f65f3ab57d088c03383e114ba1a8e\_90_shift_shiftx for cells of type $shift.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $sdffe.
+Using template $paramod$c6baa65225090ac0a120feab1b920965244aa496\_90_alu for cells of type $alu.
+Using template $paramod$7e708ae28ab761f11d0fb59d3ffc72f6a4baf5d9\_90_alu for cells of type $alu.
+Using template $paramod$fc972a7a46956c1788f3cb5257b53c8f1df2d0cc\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000000001 for cells of type $lcu.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~872 debug messages>
+
+6. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+
+7. Executing OPT pass (performing simple optimizations).
+
+7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module arbiter.
+<suppressed ~1184 debug messages>
+
+7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\arbiter'.
+<suppressed ~246 debug messages>
+Removed a total of 82 cells.
+
+7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \arbiter..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \arbiter.
+Performed a total of 0 changes.
+
+7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\arbiter'.
+Removed a total of 0 cells.
+
+7.6. Executing OPT_SHARE pass.
+
+7.7. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $auto$ff.cc:266:slice$4633 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6513, Q = \b_data [3], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6830 ($_SDFF_PP0_) from module arbiter (D = \push_data [3], Q = \b_data [3]).
+Adding SRST signal on $auto$ff.cc:266:slice$4653 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6433, Q = \b_data [23], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6832 ($_SDFF_PP0_) from module arbiter (D = \push_data [23], Q = \b_data [23]).
+Adding SRST signal on $auto$ff.cc:266:slice$4593 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6653, Q = \m_data [0], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6834 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [0], Q = \m_data [0]).
+Adding SRST signal on $auto$ff.cc:266:slice$4674 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6387, Q = \n_ptr [0], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6836 ($_SDFF_PP0_) from module arbiter (D = $add$/workspace/rtl/arbiter.v:274$471_Y [0], Q = \n_ptr [0]).
+Adding SRST signal on $auto$ff.cc:266:slice$4645 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6465, Q = \b_data [15], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6838 ($_SDFF_PP0_) from module arbiter (D = \push_data [15], Q = \b_data [15]).
+Adding SRST signal on $auto$ff.cc:266:slice$4608 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6593, Q = \m_data [15], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6840 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [15], Q = \m_data [15]).
+Adding SRST signal on $auto$ff.cc:266:slice$4596 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6641, Q = \m_data [3], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6842 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [3], Q = \m_data [3]).
+Adding SRST signal on $auto$ff.cc:266:slice$4623 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6533, Q = \m_data [30], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6844 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [30], Q = \m_data [30]).
+Adding SRST signal on $auto$ff.cc:266:slice$4605 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6605, Q = \m_data [12], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6846 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [12], Q = \m_data [12]).
+Adding SRST signal on $auto$ff.cc:266:slice$4651 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6441, Q = \b_data [21], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6848 ($_SDFF_PP0_) from module arbiter (D = \push_data [21], Q = \b_data [21]).
+Adding SRST signal on $auto$ff.cc:266:slice$4618 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6553, Q = \m_data [25], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6850 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [25], Q = \m_data [25]).
+Adding SRST signal on $auto$ff.cc:266:slice$4609 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6589, Q = \m_data [16], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6852 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [16], Q = \m_data [16]).
+Adding SRST signal on $auto$ff.cc:266:slice$4641 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6481, Q = \b_data [11], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6854 ($_SDFF_PP0_) from module arbiter (D = \push_data [11], Q = \b_data [11]).
+Adding SRST signal on $auto$ff.cc:266:slice$4601 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6621, Q = \m_data [8], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6856 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [8], Q = \m_data [8]).
+Adding SRST signal on $auto$ff.cc:266:slice$4632 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6517, Q = \b_data [2], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6858 ($_SDFF_PP0_) from module arbiter (D = \push_data [2], Q = \b_data [2]).
+Adding SRST signal on $auto$ff.cc:266:slice$4664 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6401, Q = \b_ch [0], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6860 ($_SDFF_PP0_) from module arbiter (D = \g_ch [0], Q = \b_ch [0]).
+Adding SRST signal on $auto$ff.cc:266:slice$4611 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6581, Q = \m_data [18], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6862 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [18], Q = \m_data [18]).
+Adding SRST signal on $auto$ff.cc:266:slice$4598 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6633, Q = \m_data [5], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6864 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [5], Q = \m_data [5]).
+Adding SRST signal on $auto$ff.cc:266:slice$4627 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6529, Q = \m_ch [0], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6866 ($_SDFF_PP0_) from module arbiter (D = $procmux$1652_Y [0], Q = \m_ch [0]).
+Adding SRST signal on $auto$ff.cc:266:slice$4619 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6549, Q = \m_data [26], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6868 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [26], Q = \m_data [26]).
+Adding SRST signal on $auto$ff.cc:266:slice$4620 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6545, Q = \m_data [27], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6870 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [27], Q = \m_data [27]).
+Adding SRST signal on $auto$ff.cc:266:slice$4656 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6421, Q = \b_data [26], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6872 ($_SDFF_PP0_) from module arbiter (D = \push_data [26], Q = \b_data [26]).
+Adding SRST signal on $auto$ff.cc:266:slice$4599 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6629, Q = \m_data [6], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6874 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [6], Q = \m_data [6]).
+Adding SRST signal on $auto$ff.cc:266:slice$4642 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6477, Q = \b_data [12], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6876 ($_SDFF_PP0_) from module arbiter (D = \push_data [12], Q = \b_data [12]).
+Adding SRST signal on $auto$ff.cc:266:slice$4634 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6509, Q = \b_data [4], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6878 ($_SDFF_PP0_) from module arbiter (D = \push_data [4], Q = \b_data [4]).
+Adding SRST signal on $auto$ff.cc:266:slice$4631 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6521, Q = \b_data [1], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6880 ($_SDFF_PP0_) from module arbiter (D = \push_data [1], Q = \b_data [1]).
+Adding SRST signal on $auto$ff.cc:266:slice$4640 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6485, Q = \b_data [10], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6882 ($_SDFF_PP0_) from module arbiter (D = \push_data [10], Q = \b_data [10]).
+Adding SRST signal on $auto$ff.cc:266:slice$4589 ($_DFF_P_) from module arbiter (D = $2$lookahead\s_ready$421[3:0]$469 [0], Q = \s_ready [0], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:266:slice$4625 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6663, Q = \m_tail, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6885 ($_SDFF_PP0_) from module arbiter (D = $procmux$1692_Y, Q = \m_tail).
+Adding SRST signal on $auto$ff.cc:266:slice$4626 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6667, Q = \m_urg, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6887 ($_SDFF_PP0_) from module arbiter (D = $procmux$1672_Y, Q = \m_urg).
+Adding SRST signal on $auto$ff.cc:266:slice$4624 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6703, Q = \m_data [31], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6889 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [31], Q = \m_data [31]).
+Adding SRST signal on $auto$ff.cc:266:slice$4628 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6693, Q = \m_ch [1], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6891 ($_SDFF_PP0_) from module arbiter (D = $procmux$1652_Y [1], Q = \m_ch [1]).
+Adding SRST signal on $auto$ff.cc:266:slice$4603 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6613, Q = \m_data [10], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6893 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [10], Q = \m_data [10]).
+Adding SRST signal on $auto$ff.cc:266:slice$4629 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6689, Q = \b_valid, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6895 ($_SDFF_PP0_) from module arbiter (D = $procmux$1626_Y, Q = \b_valid).
+Adding SRST signal on $auto$ff.cc:266:slice$4677 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6675, Q = \u_streak [1], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6897 ($_SDFF_PP0_) from module arbiter (D = $procmux$1486_Y [1], Q = \u_streak [1]).
+Adding SRST signal on $auto$ff.cc:266:slice$4617 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6557, Q = \m_data [24], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6899 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [24], Q = \m_data [24]).
+Adding SRST signal on $auto$ff.cc:266:slice$4648 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6453, Q = \b_data [18], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6901 ($_SDFF_PP0_) from module arbiter (D = \push_data [18], Q = \b_data [18]).
+Adding SRST signal on $auto$ff.cc:266:slice$4614 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6569, Q = \m_data [21], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6903 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [21], Q = \m_data [21]).
+Adding SRST signal on $auto$ff.cc:266:slice$4657 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6417, Q = \b_data [27], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6905 ($_SDFF_PP0_) from module arbiter (D = \push_data [27], Q = \b_data [27]).
+Adding SRST signal on $auto$ff.cc:266:slice$4594 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6649, Q = \m_data [1], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6907 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [1], Q = \m_data [1]).
+Adding SRST signal on $auto$ff.cc:266:slice$4606 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6601, Q = \m_data [13], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6909 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [13], Q = \m_data [13]).
+Adding SRST signal on $auto$ff.cc:266:slice$4661 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6715, Q = \b_data [31], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6911 ($_SDFF_PP0_) from module arbiter (D = \push_data [31], Q = \b_data [31]).
+Adding SRST signal on $auto$ff.cc:266:slice$4675 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6723, Q = \n_ptr [1], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6913 ($_SDFF_PP0_) from module arbiter (D = $add$/workspace/rtl/arbiter.v:274$471_Y [1], Q = \n_ptr [1]).
+Adding SRST signal on $auto$ff.cc:266:slice$4592 ($_DFF_P_) from module arbiter (D = $2$lookahead\s_ready$421[3:0]$469 [3], Q = \s_ready [3], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:266:slice$4666 ($_DFF_P_) from module arbiter (D = $procmux$1731_Y, Q = \m_valid, rval = 1'0).
+Adding SRST signal on $auto$ff.cc:266:slice$4636 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6501, Q = \b_data [6], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6917 ($_SDFF_PP0_) from module arbiter (D = \push_data [6], Q = \b_data [6]).
+Adding SRST signal on $auto$ff.cc:266:slice$4665 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6707, Q = \b_ch [1], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6919 ($_SDFF_PP0_) from module arbiter (D = \g_ch [1], Q = \b_ch [1]).
+Adding SRST signal on $auto$ff.cc:266:slice$4638 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6493, Q = \b_data [8], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6921 ($_SDFF_PP0_) from module arbiter (D = \push_data [8], Q = \b_data [8]).
+Adding SRST signal on $auto$ff.cc:266:slice$4668 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6711, Q = \g_ch [1], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6923 ($_SDFF_PP0_) from module arbiter (D = \sel [1], Q = \g_ch [1]).
+Adding SRST signal on $auto$ff.cc:266:slice$4659 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6409, Q = \b_data [29], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6925 ($_SDFF_PP0_) from module arbiter (D = \push_data [29], Q = \b_data [29]).
+Adding SRST signal on $auto$ff.cc:266:slice$4607 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6597, Q = \m_data [14], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6927 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [14], Q = \m_data [14]).
+Adding SRST signal on $auto$ff.cc:266:slice$4621 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6541, Q = \m_data [28], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6929 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [28], Q = \m_data [28]).
+Adding SRST signal on $auto$ff.cc:266:slice$4655 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6425, Q = \b_data [25], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6931 ($_SDFF_PP0_) from module arbiter (D = \push_data [25], Q = \b_data [25]).
+Adding SRST signal on $auto$ff.cc:266:slice$4630 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6525, Q = \b_data [0], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6933 ($_SDFF_PP0_) from module arbiter (D = \push_data [0], Q = \b_data [0]).
+Adding SRST signal on $auto$ff.cc:266:slice$4652 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6437, Q = \b_data [22], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6935 ($_SDFF_PP0_) from module arbiter (D = \push_data [22], Q = \b_data [22]).
+Adding SRST signal on $auto$ff.cc:266:slice$4660 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6405, Q = \b_data [30], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6937 ($_SDFF_PP0_) from module arbiter (D = \push_data [30], Q = \b_data [30]).
+Adding SRST signal on $auto$ff.cc:266:slice$4646 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6461, Q = \b_data [16], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6939 ($_SDFF_PP0_) from module arbiter (D = \push_data [16], Q = \b_data [16]).
+Adding SRST signal on $auto$ff.cc:266:slice$4637 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6497, Q = \b_data [7], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6941 ($_SDFF_PP0_) from module arbiter (D = \push_data [7], Q = \b_data [7]).
+Adding SRST signal on $auto$ff.cc:266:slice$4667 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6397, Q = \g_ch [0], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6943 ($_SDFF_PP0_) from module arbiter (D = \sel [0], Q = \g_ch [0]).
+Adding SRST signal on $auto$ff.cc:266:slice$4604 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6609, Q = \m_data [11], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6945 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [11], Q = \m_data [11]).
+Adding SRST signal on $auto$ff.cc:266:slice$4610 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6585, Q = \m_data [17], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6947 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [17], Q = \m_data [17]).
+Adding SRST signal on $auto$ff.cc:266:slice$4597 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6637, Q = \m_data [4], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6949 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [4], Q = \m_data [4]).
+Adding SRST signal on $auto$ff.cc:266:slice$4639 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6489, Q = \b_data [9], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6951 ($_SDFF_PP0_) from module arbiter (D = \push_data [9], Q = \b_data [9]).
+Adding SRST signal on $auto$ff.cc:266:slice$4612 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6577, Q = \m_data [19], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6953 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [19], Q = \m_data [19]).
+Adding SRST signal on $auto$ff.cc:266:slice$4672 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6391, Q = \u_ptr [0], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6955 ($_SDFF_PP0_) from module arbiter (D = $add$/workspace/rtl/arbiter.v:274$471_Y [0], Q = \u_ptr [0]).
+Adding SRST signal on $auto$ff.cc:266:slice$4658 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6413, Q = \b_data [28], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6957 ($_SDFF_PP0_) from module arbiter (D = \push_data [28], Q = \b_data [28]).
+Adding SRST signal on $auto$ff.cc:266:slice$4643 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6473, Q = \b_data [13], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6959 ($_SDFF_PP0_) from module arbiter (D = \push_data [13], Q = \b_data [13]).
+Adding SRST signal on $auto$ff.cc:266:slice$4591 ($_DFF_P_) from module arbiter (D = $2$lookahead\s_ready$421[3:0]$469 [2], Q = \s_ready [2], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:266:slice$4671 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6671, Q = \tail_ing, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6962 ($_SDFF_PP0_) from module arbiter (D = $procmux$1513_Y, Q = \tail_ing).
+Adding SRST signal on $auto$ff.cc:266:slice$4590 ($_DFF_P_) from module arbiter (D = $2$lookahead\s_ready$421[3:0]$469 [1], Q = \s_ready [1], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:266:slice$4647 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6457, Q = \b_data [17], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6965 ($_SDFF_PP0_) from module arbiter (D = \push_data [17], Q = \b_data [17]).
+Adding SRST signal on $auto$ff.cc:266:slice$4600 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6625, Q = \m_data [7], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6967 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [7], Q = \m_data [7]).
+Adding SRST signal on $auto$ff.cc:266:slice$4602 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6617, Q = \m_data [9], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6969 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [9], Q = \m_data [9]).
+Adding SRST signal on $auto$ff.cc:266:slice$4654 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6429, Q = \b_data [24], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6971 ($_SDFF_PP0_) from module arbiter (D = \push_data [24], Q = \b_data [24]).
+Adding SRST signal on $auto$ff.cc:266:slice$4622 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6537, Q = \m_data [29], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6973 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [29], Q = \m_data [29]).
+Adding SRST signal on $auto$ff.cc:266:slice$4613 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6573, Q = \m_data [20], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6975 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [20], Q = \m_data [20]).
+Adding SRST signal on $auto$ff.cc:266:slice$4676 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6383, Q = \u_streak [0], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6977 ($_SDFF_PP0_) from module arbiter (D = $procmux$1486_Y [0], Q = \u_streak [0]).
+Adding SRST signal on $auto$ff.cc:266:slice$4649 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6449, Q = \b_data [19], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6979 ($_SDFF_PP0_) from module arbiter (D = \push_data [19], Q = \b_data [19]).
+Adding SRST signal on $auto$ff.cc:266:slice$4669 ($_DFF_P_) from module arbiter (D = \cnt_after [0], Q = \cnt [0], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:266:slice$4644 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6469, Q = \b_data [14], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6982 ($_SDFF_PP0_) from module arbiter (D = \push_data [14], Q = \b_data [14]).
+Adding SRST signal on $auto$ff.cc:266:slice$4635 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6505, Q = \b_data [5], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6984 ($_SDFF_PP0_) from module arbiter (D = \push_data [5], Q = \b_data [5]).
+Adding SRST signal on $auto$ff.cc:266:slice$4595 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6645, Q = \m_data [2], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6986 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [2], Q = \m_data [2]).
+Adding SRST signal on $auto$ff.cc:266:slice$4616 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6561, Q = \m_data [23], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6988 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [23], Q = \m_data [23]).
+Adding SRST signal on $auto$ff.cc:266:slice$4615 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6565, Q = \m_data [22], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6990 ($_SDFF_PP0_) from module arbiter (D = $procmux$1712_Y [22], Q = \m_data [22]).
+Adding SRST signal on $auto$ff.cc:266:slice$4650 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6445, Q = \b_data [20], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6992 ($_SDFF_PP0_) from module arbiter (D = \push_data [20], Q = \b_data [20]).
+Adding SRST signal on $auto$ff.cc:266:slice$4673 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6679, Q = \u_ptr [1], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6994 ($_SDFF_PP0_) from module arbiter (D = $add$/workspace/rtl/arbiter.v:274$471_Y [1], Q = \u_ptr [1]).
+Adding SRST signal on $auto$ff.cc:266:slice$4584 ($_DFF_P_) from module arbiter (D = $procmux$1530_Y, Q = \active, rval = 1'0).
+Adding SRST signal on $auto$ff.cc:266:slice$4663 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6685, Q = \b_urg, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6997 ($_SDFF_PP0_) from module arbiter (D = \push_urg, Q = \b_urg).
+Adding SRST signal on $auto$ff.cc:266:slice$4662 ($_DFF_P_) from module arbiter (D = $auto$rtlil.cc:2560:MuxGate$6697, Q = \b_tail, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$6999 ($_SDFF_PP0_) from module arbiter (D = \push_tail, Q = \b_tail).
+Adding SRST signal on $auto$ff.cc:266:slice$4670 ($_DFF_P_) from module arbiter (D = \cnt_after [1], Q = \cnt [1], rval = 1'0).
+
+7.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \arbiter..
+Removed 270 unused cells and 874 unused wires.
+<suppressed ~271 debug messages>
+
+7.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module arbiter.
+<suppressed ~34 debug messages>
+
+7.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+7.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \arbiter..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+7.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \arbiter.
+Performed a total of 0 changes.
+
+7.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\arbiter'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+7.14. Executing OPT_SHARE pass.
+
+7.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \arbiter..
+Removed 0 unused cells and 30 unused wires.
+<suppressed ~1 debug messages>
+
+7.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module arbiter.
+
+7.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+7.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \arbiter..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+7.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \arbiter.
+Performed a total of 0 changes.
+
+7.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\arbiter'.
+Removed a total of 0 cells.
+
+7.22. Executing OPT_SHARE pass.
+
+7.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \arbiter..
+
+7.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module arbiter.
+
+7.26. Finished OPT passes. (There is nothing left to do.)
+
+8. Executing CHECK pass (checking for obvious problems).
+Checking module arbiter...
+Found and reported 0 problems.
+
+9. Printing statistics.
+
+=== arbiter ===
+
+   Number of wires:                211
+   Number of wire bits:           1757
+   Number of public wires:          64
+   Number of public wire bits:     522
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                514
+     $_AND_                         56
+     $_MUX_                        288
+     $_NOT_                         33
+     $_OR_                          38
+     $_SDFFE_PP0P_                  82
+     $_SDFF_PP0_                     8
+     $_XOR_                          9
+
+{
+   "creator": "Yosys 0.23 (git sha1 7ce5011c24b)",
+   "invocation": "stat -json ",
+   "modules": {
+      "\\arbiter": {
+         "num_wires":         211,
+         "num_wire_bits":     1757,
+         "num_pub_wires":     64,
+         "num_pub_wire_bits": 522,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         514,
+         "num_cells_by_type": {
+            "$_AND_": 56,
+            "$_MUX_": 288,
+            "$_NOT_": 33,
+            "$_OR_": 38,
+            "$_SDFFE_PP0P_": 82,
+            "$_SDFF_PP0_": 8,
+            "$_XOR_": 9
+         }
+      }
+   },
+      "design": {
+         "num_wires":         211,
+         "num_wire_bits":     1757,
+         "num_pub_wires":     64,
+         "num_pub_wire_bits": 522,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         514,
+         "num_cells_by_type": {
+            "$_AND_": 56,
+            "$_MUX_": 288,
+            "$_NOT_": 33,
+            "$_OR_": 38,
+            "$_SDFFE_PP0P_": 82,
+            "$_SDFF_PP0_": 8,
+            "$_XOR_": 9
+         }
+      }
+}
+
+End of script. Logfile hash: 6c14c2489e, CPU: user 0.74s system 0.03s, MEM: 30.67 MB peak
+Yosys 0.23 (git sha1 7ce5011c24b)
+Time spent: 32% 24x opt_expr (0 sec), 13% 1x techmap (0 sec), ...

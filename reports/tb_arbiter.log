@@ -1,0 +1,29 @@
+VCD info: dumpfile /tmp/gsb/build/tb_arbiter.vcd opened for output.
+T1 reset check done (cyc=6)
+  PKT[0] ch=0 urg=0 pid=10 len=4 end_cyc=18
+  PKT[1] ch=1 urg=0 pid=11 len=4 end_cyc=23
+  PKT[2] ch=2 urg=0 pid=12 len=4 end_cyc=28
+  PKT[3] ch=3 urg=0 pid=13 len=4 end_cyc=33
+T2 deadline span from arrival 11 -> last end 33 = 22 cycles (limit 24)
+  PKT[0] ch=0 urg=1 pid=20 len=4 end_cyc=50
+  PKT[1] ch=1 urg=1 pid=21 len=4 end_cyc=55
+  PKT[2] ch=2 urg=1 pid=22 len=4 end_cyc=60
+  PKT[3] ch=3 urg=1 pid=23 len=4 end_cyc=65
+T3 all-urgent span = 22 cycles
+  PKT[0] ch=0 urg=0 pid=30 len=1 end_cyc=79
+  PKT[1] ch=1 urg=0 pid=31 len=4 end_cyc=86
+  PKT[2] ch=2 urg=0 pid=32 len=2 end_cyc=89
+  PKT[3] ch=3 urg=0 pid=33 len=3 end_cyc=95
+T4 backpressure mixed-length check done
+  PKT[0] ch=0 urg=1 pid=40 len=1 end_cyc=114
+  PKT[1] ch=1 urg=1 pid=41 len=1 end_cyc=116
+  PKT[2] ch=2 urg=0 pid=42 len=1 end_cyc=118
+  PKT[3] ch=3 urg=0 pid=43 len=1 end_cyc=120
+  PKT[4] ch=3 urg=1 pid=44 len=2 end_cyc=129
+  PKT[5] ch=0 urg=0 pid=45 len=1 end_cyc=131
+  PKT[6] ch=1 urg=0 pid=46 len=1 end_cyc=133
+  PKT[7] ch=0 urg=1 pid=47 len=1 end_cyc=141
+  PKT[8] ch=1 urg=1 pid=48 len=1 end_cyc=143
+  PKT[9] ch=2 urg=0 pid=49 len=1 end_cyc=145
+T5 arbitration-policy check done
+TB_PASS: all directed checks passed

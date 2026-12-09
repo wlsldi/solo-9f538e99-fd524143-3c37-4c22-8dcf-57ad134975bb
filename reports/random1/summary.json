@@ -1,0 +1,2402 @@
+[
+ {
+  "seed": 1,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 18
+ },
+ {
+  "seed": 2,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 16
+ },
+ {
+  "seed": 3,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 23
+ },
+ {
+  "seed": 4,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 3,
+  "events": 7
+ },
+ {
+  "seed": 5,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 16
+ },
+ {
+  "seed": 6,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 14
+ },
+ {
+  "seed": 7,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 12
+ },
+ {
+  "seed": 8,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 14
+ },
+ {
+  "seed": 9,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 18
+ },
+ {
+  "seed": 10,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 11,
+  "events": 26
+ },
+ {
+  "seed": 11,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 19
+ },
+ {
+  "seed": 12,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 16
+ },
+ {
+  "seed": 13,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 9
+ },
+ {
+  "seed": 14,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 10
+ },
+ {
+  "seed": 15,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 8
+ },
+ {
+  "seed": 16,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 14
+ },
+ {
+  "seed": 17,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 15
+ },
+ {
+  "seed": 18,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 19
+ },
+ {
+  "seed": 19,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 13
+ },
+ {
+  "seed": 20,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 9
+ },
+ {
+  "seed": 21,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 2,
+  "events": 5
+ },
+ {
+  "seed": 22,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 14
+ },
+ {
+  "seed": 23,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 11
+ },
+ {
+  "seed": 24,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 13
+ },
+ {
+  "seed": 25,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 11
+ },
+ {
+  "seed": 26,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 12
+ },
+ {
+  "seed": 27,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 3,
+  "events": 4
+ },
+ {
+  "seed": 28,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 10
+ },
+ {
+  "seed": 29,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 9,
+  "events": 26
+ },
+ {
+  "seed": 30,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 9
+ },
+ {
+  "seed": 31,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 18
+ },
+ {
+  "seed": 32,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 2,
+  "events": 5
+ },
+ {
+  "seed": 33,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 9,
+  "events": 23
+ },
+ {
+  "seed": 34,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 9,
+  "events": 27
+ },
+ {
+  "seed": 35,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 12
+ },
+ {
+  "seed": 36,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 3,
+  "events": 7
+ },
+ {
+  "seed": 37,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 14
+ },
+ {
+  "seed": 38,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 9
+ },
+ {
+  "seed": 39,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 3,
+  "events": 6
+ },
+ {
+  "seed": 40,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 13
+ },
+ {
+  "seed": 41,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 11
+ },
+ {
+  "seed": 42,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 20
+ },
+ {
+  "seed": 43,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 18
+ },
+ {
+  "seed": 44,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 18
+ },
+ {
+  "seed": 45,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 11
+ },
+ {
+  "seed": 46,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 2,
+  "events": 4
+ },
+ {
+  "seed": 47,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 21
+ },
+ {
+  "seed": 48,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 2,
+  "events": 2
+ },
+ {
+  "seed": 49,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 3,
+  "events": 8
+ },
+ {
+  "seed": 50,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 11
+ },
+ {
+  "seed": 51,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 11
+ },
+ {
+  "seed": 52,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 9
+ },
+ {
+  "seed": 53,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 7
+ },
+ {
+  "seed": 54,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 19
+ },
+ {
+  "seed": 55,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 12
+ },
+ {
+  "seed": 56,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 3,
+  "events": 6
+ },
+ {
+  "seed": 57,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 2,
+  "events": 7
+ },
+ {
+  "seed": 58,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 17
+ },
+ {
+  "seed": 59,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 9
+ },
+ {
+  "seed": 60,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 12
+ },
+ {
+  "seed": 61,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 21
+ },
+ {
+  "seed": 62,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 19
+ },
+ {
+  "seed": 63,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 17
+ },
+ {
+  "seed": 64,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 5
+ },
+ {
+  "seed": 65,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 22
+ },
+ {
+  "seed": 66,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 9,
+  "events": 18
+ },
+ {
+  "seed": 67,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 9,
+  "events": 25
+ },
+ {
+  "seed": 68,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 10,
+  "events": 20
+ },
+ {
+  "seed": 69,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 18
+ },
+ {
+  "seed": 70,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 9,
+  "events": 18
+ },
+ {
+  "seed": 71,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 9
+ },
+ {
+  "seed": 72,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 7
+ },
+ {
+  "seed": 73,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 12
+ },
+ {
+  "seed": 74,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 8
+ },
+ {
+  "seed": 75,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 1,
+  "events": 1
+ },
+ {
+  "seed": 76,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 15
+ },
+ {
+  "seed": 77,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 3,
+  "events": 6
+ },
+ {
+  "seed": 78,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 20
+ },
+ {
+  "seed": 79,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 20
+ },
+ {
+  "seed": 80,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 19
+ },
+ {
+  "seed": 81,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 2,
+  "events": 4
+ },
+ {
+  "seed": 82,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 19
+ },
+ {
+  "seed": 83,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 16
+ },
+ {
+  "seed": 84,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 24
+ },
+ {
+  "seed": 85,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 13
+ },
+ {
+  "seed": 86,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 18
+ },
+ {
+  "seed": 87,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 5
+ },
+ {
+  "seed": 88,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 14
+ },
+ {
+  "seed": 89,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 14
+ },
+ {
+  "seed": 90,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 12
+ },
+ {
+  "seed": 91,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 3,
+  "events": 9
+ },
+ {
+  "seed": 92,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 20
+ },
+ {
+  "seed": 93,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 11
+ },
+ {
+  "seed": 94,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 20
+ },
+ {
+  "seed": 95,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 16
+ },
+ {
+  "seed": 96,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 13
+ },
+ {
+  "seed": 97,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 11
+ },
+ {
+  "seed": 98,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 18
+ },
+ {
+  "seed": 99,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 15
+ },
+ {
+  "seed": 100,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 3,
+  "events": 8
+ },
+ {
+  "seed": 101,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 19
+ },
+ {
+  "seed": 102,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 17
+ },
+ {
+  "seed": 103,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 17
+ },
+ {
+  "seed": 104,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 3,
+  "events": 10
+ },
+ {
+  "seed": 105,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 18
+ },
+ {
+  "seed": 106,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 13
+ },
+ {
+  "seed": 107,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 13
+ },
+ {
+  "seed": 108,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 10,
+  "events": 20
+ },
+ {
+  "seed": 109,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 6
+ },
+ {
+  "seed": 110,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 12,
+  "events": 19
+ },
+ {
+  "seed": 111,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 3,
+  "events": 10
+ },
+ {
+  "seed": 112,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 18
+ },
+ {
+  "seed": 113,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 2,
+  "events": 5
+ },
+ {
+  "seed": 114,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 15
+ },
+ {
+  "seed": 115,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 21
+ },
+ {
+  "seed": 116,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 19
+ },
+ {
+  "seed": 117,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 3,
+  "events": 7
+ },
+ {
+  "seed": 118,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 2,
+  "events": 4
+ },
+ {
+  "seed": 119,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 11
+ },
+ {
+  "seed": 120,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 13
+ },
+ {
+  "seed": 121,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 19
+ },
+ {
+  "seed": 122,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 12
+ },
+ {
+  "seed": 123,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 12,
+  "events": 20
+ },
+ {
+  "seed": 124,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 6
+ },
+ {
+  "seed": 125,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 23
+ },
+ {
+  "seed": 126,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 10,
+  "events": 22
+ },
+ {
+  "seed": 127,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 3,
+  "events": 6
+ },
+ {
+  "seed": 128,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 3,
+  "events": 9
+ },
+ {
+  "seed": 129,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 8
+ },
+ {
+  "seed": 130,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 22
+ },
+ {
+  "seed": 131,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 19
+ },
+ {
+  "seed": 132,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 18
+ },
+ {
+  "seed": 133,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 3,
+  "events": 9
+ },
+ {
+  "seed": 134,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 17
+ },
+ {
+  "seed": 135,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 18
+ },
+ {
+  "seed": 136,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 14
+ },
+ {
+  "seed": 137,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 22
+ },
+ {
+  "seed": 138,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 15
+ },
+ {
+  "seed": 139,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 15
+ },
+ {
+  "seed": 140,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 9,
+  "events": 20
+ },
+ {
+  "seed": 141,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 9,
+  "events": 28
+ },
+ {
+  "seed": 142,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 16
+ },
+ {
+  "seed": 143,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 9,
+  "events": 20
+ },
+ {
+  "seed": 144,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 3,
+  "events": 8
+ },
+ {
+  "seed": 145,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 13
+ },
+ {
+  "seed": 146,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 10,
+  "events": 22
+ },
+ {
+  "seed": 147,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 11
+ },
+ {
+  "seed": 148,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 12,
+  "events": 32
+ },
+ {
+  "seed": 149,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 21
+ },
+ {
+  "seed": 150,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 10
+ },
+ {
+  "seed": 151,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 17
+ },
+ {
+  "seed": 152,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 9
+ },
+ {
+  "seed": 153,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 18
+ },
+ {
+  "seed": 154,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 23
+ },
+ {
+  "seed": 155,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 22
+ },
+ {
+  "seed": 156,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 12
+ },
+ {
+  "seed": 157,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 10
+ },
+ {
+  "seed": 158,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 9,
+  "events": 26
+ },
+ {
+  "seed": 159,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 3,
+  "events": 7
+ },
+ {
+  "seed": 160,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 2,
+  "events": 3
+ },
+ {
+  "seed": 161,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 17
+ },
+ {
+  "seed": 162,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 9,
+  "events": 29
+ },
+ {
+  "seed": 163,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 13
+ },
+ {
+  "seed": 164,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 13
+ },
+ {
+  "seed": 165,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 10,
+  "events": 27
+ },
+ {
+  "seed": 166,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 9,
+  "events": 23
+ },
+ {
+  "seed": 167,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 17
+ },
+ {
+  "seed": 168,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 14
+ },
+ {
+  "seed": 169,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 11
+ },
+ {
+  "seed": 170,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 23
+ },
+ {
+  "seed": 171,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 9,
+  "events": 19
+ },
+ {
+  "seed": 172,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 10,
+  "events": 23
+ },
+ {
+  "seed": 173,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 18
+ },
+ {
+  "seed": 174,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 11
+ },
+ {
+  "seed": 175,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 14
+ },
+ {
+  "seed": 176,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 10,
+  "events": 29
+ },
+ {
+  "seed": 177,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 16
+ },
+ {
+  "seed": 178,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 9,
+  "events": 20
+ },
+ {
+  "seed": 179,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 19
+ },
+ {
+  "seed": 180,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 11
+ },
+ {
+  "seed": 181,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 20
+ },
+ {
+  "seed": 182,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 3,
+  "events": 5
+ },
+ {
+  "seed": 183,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 3,
+  "events": 3
+ },
+ {
+  "seed": 184,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 12
+ },
+ {
+  "seed": 185,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 22
+ },
+ {
+  "seed": 186,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 13
+ },
+ {
+  "seed": 187,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 20
+ },
+ {
+  "seed": 188,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 8
+ },
+ {
+  "seed": 189,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 5,
+  "events": 10
+ },
+ {
+  "seed": 190,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 9,
+  "events": 23
+ },
+ {
+  "seed": 191,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 15
+ },
+ {
+  "seed": 192,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 3,
+  "events": 9
+ },
+ {
+  "seed": 193,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 10,
+  "events": 23
+ },
+ {
+  "seed": 194,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 6,
+  "events": 16
+ },
+ {
+  "seed": 195,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 14
+ },
+ {
+  "seed": 196,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 7,
+  "events": 23
+ },
+ {
+  "seed": 197,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 19
+ },
+ {
+  "seed": 198,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 4,
+  "events": 8
+ },
+ {
+  "seed": 199,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 13
+ },
+ {
+  "seed": 200,
+  "pass": true,
+  "diffs": {
+   "event_diffs": [],
+   "trace_diffs": 0,
+   "trace_examples": []
+  },
+  "checks_failed": [],
+  "packets": 8,
+  "events": 15
+ }
+]

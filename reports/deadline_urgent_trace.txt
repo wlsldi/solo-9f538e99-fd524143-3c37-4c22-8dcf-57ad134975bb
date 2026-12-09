@@ -1,0 +1,59 @@
+# Per-cycle output trace for scenario: deadline_urg
+# Interface: m_valid/m_data[31:0]/m_tail/m_urg/m_ch + downstream m_ready;
+# H= marks a TRUE egress handshake (m_valid & m_ready at the posedge).
+# s_rdy = registered per-channel ingress ready vector [ch3..ch0],
+# s_vld = source valid vector [ch3..ch0] sampled at the negedge snapshot.
+
+ cyc mv m_ch m_urg m_tail     m_data  s_rdy  s_vld  handshake
+   1  0    0     0      0 0x00000000 0000  0000  
+   2  0    0     0      0 0x00000000 0000  0000  
+   3  0    0     0      0 0x00000000 0000  0000  
+   4  0    0     0      0 0x00000000 0000  0000  
+   5  0    0     0      0 0x00000000 0000  0000  
+   6  0    0     0      0 0x00000000 0000  0000  
+   7  0    0     0      0 0x00000000 0000  0000  
+   8  0    0     0      0 0x00000000 0000  1111  
+   9  0    0     0      0 0x00000000 0001  1111  
+  10  1    0     1      0 0xA5001000 0001  1111  
+  11  1    0     1      0 0xA5001001 0001  1111  HANDHSHAKE ch0 data=0xA5001000 tail=0 urg=1
+  12  1    0     1      0 0xA5001002 0001  1111  HANDHSHAKE ch0 data=0xA5001001 tail=0 urg=1
+  13  1    0     1      1 0xA5001003 0000  1110  HANDHSHAKE ch0 data=0xA5001002 tail=0 urg=1
+  14  0    0     1      1 0xA5001003 0010  1110  HANDHSHAKE ch0 data=0xA5001003 tail=1 urg=1
+  15  1    1     1      0 0xA5011100 0010  1110  
+  16  1    1     1      0 0xA5011101 0010  1110  HANDHSHAKE ch1 data=0xA5011100 tail=0 urg=1
+  17  1    1     1      0 0xA5011102 0010  1110  HANDHSHAKE ch1 data=0xA5011101 tail=0 urg=1
+  18  1    1     1      1 0xA5011103 0000  1100  HANDHSHAKE ch1 data=0xA5011102 tail=0 urg=1
+  19  0    1     1      1 0xA5011103 0100  1100  HANDHSHAKE ch1 data=0xA5011103 tail=1 urg=1
+  20  1    2     1      0 0xA5021200 0100  1100  
+  21  1    2     1      0 0xA5021201 0100  1100  HANDHSHAKE ch2 data=0xA5021200 tail=0 urg=1
+  22  1    2     1      0 0xA5021202 0100  1100  HANDHSHAKE ch2 data=0xA5021201 tail=0 urg=1
+  23  1    2     1      1 0xA5021203 0000  1000  HANDHSHAKE ch2 data=0xA5021202 tail=0 urg=1
+  24  0    2     1      1 0xA5021203 1000  1000  HANDHSHAKE ch2 data=0xA5021203 tail=1 urg=1
+  25  1    3     1      0 0xA5031300 1000  1000  
+  26  1    3     1      0 0xA5031301 1000  1000  HANDHSHAKE ch3 data=0xA5031300 tail=0 urg=1
+  27  1    3     1      0 0xA5031302 1000  1000  HANDHSHAKE ch3 data=0xA5031301 tail=0 urg=1
+  28  1    3     1      1 0xA5031303 0000  0000  HANDHSHAKE ch3 data=0xA5031302 tail=0 urg=1
+  29  0    3     1      1 0xA5031303 0000  0000  HANDHSHAKE ch3 data=0xA5031303 tail=1 urg=1
+  30  0    3     1      1 0xA5031303 0000  0000  
+  31  0    3     1      1 0xA5031303 0000  0000  
+  32  0    3     1      1 0xA5031303 0000  0000  
+  33  0    3     1      1 0xA5031303 0000  0000  
+  34  0    3     1      1 0xA5031303 0000  0000  
+  35  0    3     1      1 0xA5031303 0000  0000  
+  36  0    3     1      1 0xA5031303 0000  0000  
+
+Packet order / completion cycles (true tail handshakes):
+  #0 ch0 urg=1 len=4 first_out_cyc=11 tail_done_cyc=14
+  #1 ch1 urg=1 len=4 first_out_cyc=16 tail_done_cyc=19
+  #2 ch2 urg=1 len=4 first_out_cyc=21 tail_done_cyc=24
+  #3 ch3 urg=1 len=4 first_out_cyc=26 tail_done_cyc=29
+
+  [PASS] ingress_exact_ch0: ch0: ingress 4/4 beats
+  [PASS] ingress_exact_ch1: ch1: ingress 4/4 beats
+  [PASS] ingress_exact_ch2: ch2: ingress 4/4 beats
+  [PASS] ingress_exact_ch3: ch3: ingress 4/4 beats
+  [PASS] egress_provenance_order: all beats matched 1:1 in order
+  [PASS] packet_framing: 4 packets well-formed
+  [PASS] deadline_24_from_arrival_tag: arrival_tag=8 last_tail_handshake_cyc=29 span=21
+  [PASS] deadline_24_from_first_valid: first_s_valid_cyc=8 last_end=29 span=21
+  [PASS] reset_no_valid_cyc1: cyc1 m_valid=0

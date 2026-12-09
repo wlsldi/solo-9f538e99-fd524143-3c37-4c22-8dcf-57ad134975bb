@@ -1,0 +1,631 @@
+{
+ "synthesis": {
+  "ff_bits": 90,
+  "latches": 0,
+  "cell_types": {
+   "$_AND_": 56,
+   "$_MUX_": 288,
+   "$_NOT_": 33,
+   "$_OR_": 38,
+   "$_SDFFE_PP0P_": 82,
+   "$_SDFF_PP0_": 8,
+   "$_XOR_": 9
+  },
+  "warnings": [],
+  "returncode": 0
+ },
+ "scenarios": {
+  "deadline_normal": {
+   "pass": true,
+   "packet_order": [
+    {
+     "order": 0,
+     "ch": 0,
+     "urg": 0,
+     "len": 4,
+     "start_cycle": 11,
+     "end_cycle": 14
+    },
+    {
+     "order": 1,
+     "ch": 1,
+     "urg": 0,
+     "len": 4,
+     "start_cycle": 16,
+     "end_cycle": 19
+    },
+    {
+     "order": 2,
+     "ch": 2,
+     "urg": 0,
+     "len": 4,
+     "start_cycle": 21,
+     "end_cycle": 24
+    },
+    {
+     "order": 3,
+     "ch": 3,
+     "urg": 0,
+     "len": 4,
+     "start_cycle": 26,
+     "end_cycle": 29
+    }
+   ],
+   "checks": [
+    {
+     "check": "ingress_exact_ch0",
+     "pass": true,
+     "detail": "ch0: ingress 4/4 beats"
+    },
+    {
+     "check": "ingress_exact_ch1",
+     "pass": true,
+     "detail": "ch1: ingress 4/4 beats"
+    },
+    {
+     "check": "ingress_exact_ch2",
+     "pass": true,
+     "detail": "ch2: ingress 4/4 beats"
+    },
+    {
+     "check": "ingress_exact_ch3",
+     "pass": true,
+     "detail": "ch3: ingress 4/4 beats"
+    },
+    {
+     "check": "egress_provenance_order",
+     "pass": true,
+     "detail": "all beats matched 1:1 in order"
+    },
+    {
+     "check": "packet_framing",
+     "pass": true,
+     "detail": "4 packets well-formed"
+    },
+    {
+     "check": "deadline_24_from_arrival_tag",
+     "pass": true,
+     "detail": "arrival_tag=8 last_tail_handshake_cyc=29 span=21"
+    },
+    {
+     "check": "deadline_24_from_first_valid",
+     "pass": true,
+     "detail": "first_s_valid_cyc=8 last_end=29 span=21"
+    },
+    {
+     "check": "reset_no_valid_cyc1",
+     "pass": true,
+     "detail": "cyc1 m_valid=0"
+    }
+   ],
+   "differential": {
+    "event_diffs": [],
+    "trace_diffs": 0,
+    "trace_examples": []
+   },
+   "rtl_output_events": [
+    {
+     "cycle": 11,
+     "ch": 0,
+     "data": 2768244736,
+     "tail": 0,
+     "urg": 0
+    },
+    {
+     "cycle": 12,
+     "ch": 0,
+     "data": 2768244737,
+     "tail": 0,
+     "urg": 0
+    },
+    {
+     "cycle": 13,
+     "ch": 0,
+     "data": 2768244738,
+     "tail": 0,
+     "urg": 0
+    },
+    {
+     "cycle": 14,
+     "ch": 0,
+     "data": 2768244739,
+     "tail": 1,
+     "urg": 0
+    },
+    {
+     "cycle": 16,
+     "ch": 1,
+     "data": 2768310528,
+     "tail": 0,
+     "urg": 0
+    },
+    {
+     "cycle": 17,
+     "ch": 1,
+     "data": 2768310529,
+     "tail": 0,
+     "urg": 0
+    },
+    {
+     "cycle": 18,
+     "ch": 1,
+     "data": 2768310530,
+     "tail": 0,
+     "urg": 0
+    },
+    {
+     "cycle": 19,
+     "ch": 1,
+     "data": 2768310531,
+     "tail": 1,
+     "urg": 0
+    },
+    {
+     "cycle": 21,
+     "ch": 2,
+     "data": 2768376320,
+     "tail": 0,
+     "urg": 0
+    },
+    {
+     "cycle": 22,
+     "ch": 2,
+     "data": 2768376321,
+     "tail": 0,
+     "urg": 0
+    },
+    {
+     "cycle": 23,
+     "ch": 2,
+     "data": 2768376322,
+     "tail": 0,
+     "urg": 0
+    },
+    {
+     "cycle": 24,
+     "ch": 2,
+     "data": 2768376323,
+     "tail": 1,
+     "urg": 0
+    },
+    {
+     "cycle": 26,
+     "ch": 3,
+     "data": 2768442112,
+     "tail": 0,
+     "urg": 0
+    },
+    {
+     "cycle": 27,
+     "ch": 3,
+     "data": 2768442113,
+     "tail": 0,
+     "urg": 0
+    },
+    {
+     "cycle": 28,
+     "ch": 3,
+     "data": 2768442114,
+     "tail": 0,
+     "urg": 0
+    },
+    {
+     "cycle": 29,
+     "ch": 3,
+     "data": 2768442115,
+     "tail": 1,
+     "urg": 0
+    }
+   ]
+  },
+  "deadline_urgent": {
+   "pass": true,
+   "packet_order": [
+    {
+     "order": 0,
+     "ch": 0,
+     "urg": 1,
+     "len": 4,
+     "start_cycle": 11,
+     "end_cycle": 14
+    },
+    {
+     "order": 1,
+     "ch": 1,
+     "urg": 1,
+     "len": 4,
+     "start_cycle": 16,
+     "end_cycle": 19
+    },
+    {
+     "order": 2,
+     "ch": 2,
+     "urg": 1,
+     "len": 4,
+     "start_cycle": 21,
+     "end_cycle": 24
+    },
+    {
+     "order": 3,
+     "ch": 3,
+     "urg": 1,
+     "len": 4,
+     "start_cycle": 26,
+     "end_cycle": 29
+    }
+   ],
+   "checks": [
+    {
+     "check": "ingress_exact_ch0",
+     "pass": true,
+     "detail": "ch0: ingress 4/4 beats"
+    },
+    {
+     "check": "ingress_exact_ch1",
+     "pass": true,
+     "detail": "ch1: ingress 4/4 beats"
+    },
+    {
+     "check": "ingress_exact_ch2",
+     "pass": true,
+     "detail": "ch2: ingress 4/4 beats"
+    },
+    {
+     "check": "ingress_exact_ch3",
+     "pass": true,
+     "detail": "ch3: ingress 4/4 beats"
+    },
+    {
+     "check": "egress_provenance_order",
+     "pass": true,
+     "detail": "all beats matched 1:1 in order"
+    },
+    {
+     "check": "packet_framing",
+     "pass": true,
+     "detail": "4 packets well-formed"
+    },
+    {
+     "check": "deadline_24_from_arrival_tag",
+     "pass": true,
+     "detail": "arrival_tag=8 last_tail_handshake_cyc=29 span=21"
+    },
+    {
+     "check": "deadline_24_from_first_valid",
+     "pass": true,
+     "detail": "first_s_valid_cyc=8 last_end=29 span=21"
+    },
+    {
+     "check": "reset_no_valid_cyc1",
+     "pass": true,
+     "detail": "cyc1 m_valid=0"
+    }
+   ],
+   "differential": {
+    "event_diffs": [],
+    "trace_diffs": 0,
+    "trace_examples": []
+   },
+   "rtl_output_events": [
+    {
+     "cycle": 11,
+     "ch": 0,
+     "data": 2768244736,
+     "tail": 0,
+     "urg": 1
+    },
+    {
+     "cycle": 12,
+     "ch": 0,
+     "data": 2768244737,
+     "tail": 0,
+     "urg": 1
+    },
+    {
+     "cycle": 13,
+     "ch": 0,
+     "data": 2768244738,
+     "tail": 0,
+     "urg": 1
+    },
+    {
+     "cycle": 14,
+     "ch": 0,
+     "data": 2768244739,
+     "tail": 1,
+     "urg": 1
+    },
+    {
+     "cycle": 16,
+     "ch": 1,
+     "data": 2768310528,
+     "tail": 0,
+     "urg": 1
+    },
+    {
+     "cycle": 17,
+     "ch": 1,
+     "data": 2768310529,
+     "tail": 0,
+     "urg": 1
+    },
+    {
+     "cycle": 18,
+     "ch": 1,
+     "data": 2768310530,
+     "tail": 0,
+     "urg": 1
+    },
+    {
+     "cycle": 19,
+     "ch": 1,
+     "data": 2768310531,
+     "tail": 1,
+     "urg": 1
+    },
+    {
+     "cycle": 21,
+     "ch": 2,
+     "data": 2768376320,
+     "tail": 0,
+     "urg": 1
+    },
+    {
+     "cycle": 22,
+     "ch": 2,
+     "data": 2768376321,
+     "tail": 0,
+     "urg": 1
+    },
+    {
+     "cycle": 23,
+     "ch": 2,
+     "data": 2768376322,
+     "tail": 0,
+     "urg": 1
+    },
+    {
+     "cycle": 24,
+     "ch": 2,
+     "data": 2768376323,
+     "tail": 1,
+     "urg": 1
+    },
+    {
+     "cycle": 26,
+     "ch": 3,
+     "data": 2768442112,
+     "tail": 0,
+     "urg": 1
+    },
+    {
+     "cycle": 27,
+     "ch": 3,
+     "data": 2768442113,
+     "tail": 0,
+     "urg": 1
+    },
+    {
+     "cycle": 28,
+     "ch": 3,
+     "data": 2768442114,
+     "tail": 0,
+     "urg": 1
+    },
+    {
+     "cycle": 29,
+     "ch": 3,
+     "data": 2768442115,
+     "tail": 1,
+     "urg": 1
+    }
+   ]
+  },
+  "policy_handcraft": {
+   "pass": true,
+   "packet_order": [
+    {
+     "order": 0,
+     "ch": 0,
+     "urg": 1,
+     "len": 1,
+     "start_cycle": 13,
+     "end_cycle": 13
+    },
+    {
+     "order": 1,
+     "ch": 1,
+     "urg": 1,
+     "len": 1,
+     "start_cycle": 15,
+     "end_cycle": 15
+    },
+    {
+     "order": 2,
+     "ch": 2,
+     "urg": 0,
+     "len": 1,
+     "start_cycle": 17,
+     "end_cycle": 17
+    },
+    {
+     "order": 3,
+     "ch": 3,
+     "urg": 0,
+     "len": 1,
+     "start_cycle": 19,
+     "end_cycle": 19
+    },
+    {
+     "order": 4,
+     "ch": 3,
+     "urg": 1,
+     "len": 2,
+     "start_cycle": 43,
+     "end_cycle": 44
+    },
+    {
+     "order": 5,
+     "ch": 0,
+     "urg": 0,
+     "len": 1,
+     "start_cycle": 46,
+     "end_cycle": 46
+    },
+    {
+     "order": 6,
+     "ch": 1,
+     "urg": 0,
+     "len": 1,
+     "start_cycle": 48,
+     "end_cycle": 48
+    },
+    {
+     "order": 7,
+     "ch": 0,
+     "urg": 1,
+     "len": 1,
+     "start_cycle": 83,
+     "end_cycle": 83
+    },
+    {
+     "order": 8,
+     "ch": 1,
+     "urg": 1,
+     "len": 1,
+     "start_cycle": 85,
+     "end_cycle": 85
+    },
+    {
+     "order": 9,
+     "ch": 2,
+     "urg": 0,
+     "len": 1,
+     "start_cycle": 87,
+     "end_cycle": 87
+    }
+   ],
+   "checks": [
+    {
+     "check": "ingress_exact_ch0",
+     "pass": true,
+     "detail": "ch0: ingress 3/3 beats"
+    },
+    {
+     "check": "ingress_exact_ch1",
+     "pass": true,
+     "detail": "ch1: ingress 3/3 beats"
+    },
+    {
+     "check": "ingress_exact_ch2",
+     "pass": true,
+     "detail": "ch2: ingress 2/2 beats"
+    },
+    {
+     "check": "ingress_exact_ch3",
+     "pass": true,
+     "detail": "ch3: ingress 3/3 beats"
+    },
+    {
+     "check": "egress_provenance_order",
+     "pass": true,
+     "detail": "all beats matched 1:1 in order"
+    },
+    {
+     "check": "packet_framing",
+     "pass": true,
+     "detail": "10 packets well-formed"
+    },
+    {
+     "check": "reset_no_valid_cyc1",
+     "pass": true,
+     "detail": "cyc1 m_valid=0"
+    }
+   ],
+   "differential": {
+    "event_diffs": [],
+    "trace_diffs": 0,
+    "trace_examples": []
+   },
+   "rtl_output_events": [
+    {
+     "cycle": 13,
+     "ch": 0,
+     "data": 2768250880,
+     "tail": 1,
+     "urg": 1
+    },
+    {
+     "cycle": 15,
+     "ch": 1,
+     "data": 2768316672,
+     "tail": 1,
+     "urg": 1
+    },
+    {
+     "cycle": 17,
+     "ch": 2,
+     "data": 2768382464,
+     "tail": 1,
+     "urg": 0
+    },
+    {
+     "cycle": 19,
+     "ch": 3,
+     "data": 2768448256,
+     "tail": 1,
+     "urg": 0
+    },
+    {
+     "cycle": 43,
+     "ch": 3,
+     "data": 2768448512,
+     "tail": 0,
+     "urg": 1
+    },
+    {
+     "cycle": 44,
+     "ch": 3,
+     "data": 2768448513,
+     "tail": 1,
+     "urg": 1
+    },
+    {
+     "cycle": 46,
+     "ch": 0,
+     "data": 2768252160,
+     "tail": 1,
+     "urg": 0
+    },
+    {
+     "cycle": 48,
+     "ch": 1,
+     "data": 2768317952,
+     "tail": 1,
+     "urg": 0
+    },
+    {
+     "cycle": 83,
+     "ch": 0,
+     "data": 2768252672,
+     "tail": 1,
+     "urg": 1
+    },
+    {
+     "cycle": 85,
+     "ch": 1,
+     "data": 2768318464,
+     "tail": 1,
+     "urg": 1
+    },
+    {
+     "cycle": 87,
+     "ch": 2,
+     "data": 2768384256,
+     "tail": 1,
+     "urg": 0
+    }
+   ]
+  }
+ }
+}
